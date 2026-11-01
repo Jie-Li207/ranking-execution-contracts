@@ -4,6 +4,29 @@ Core implementation for rooted candidate selection, graph reranking, cohort depe
 
 Code and numerical evidence are provided in the [research artifact](https://github.com/Jie-Li207/ranking-execution-contracts/releases/tag/research-artifact). Download [operator results](https://github.com/Jie-Li207/ranking-execution-contracts/releases/download/research-artifact/retrieval-contracts-operator-results.zip) for rooted selection, reranking, cohort and cross-budget experiments, and [native update results](https://github.com/Jie-Li207/ranking-execution-contracts/releases/download/research-artifact/retrieval-contracts-update-results.zip) for adjacency-read certificates and matched-interface cache workloads. Both evidence archives are needed to inspect all results in the paper. The [core source ZIP](https://github.com/Jie-Li207/ranking-execution-contracts/releases/download/research-artifact/retrieval-contracts-code.zip) contains no data, model weights or generated results.
 
+## Paper-to-artifact map
+
+Use both result archives. Paths below are relative to the indicated extracted archive; the operator archive also contains the machine-readable `manuscript_evidence_map.json`. Older maps under `provenance/` describe earlier displays and are retained only for traceability.
+
+| Paper item | Evidence |
+|---|---|
+| Table I | Analytical contracts; core work/directed_objective_core.py, work/budget_cache.py and work/native_observer/observer.cpp. |
+| Table II | operator: native/*_query_results.json. |
+| Table III | operator: enumerated/*.csv, statistics/ and oracle_inputs/. |
+| Table IV | operator: controls/*.csv; select the displayed weight, operator and partition. |
+| Table V | operator: results/rev3/common_rank_depth.json and visual/. |
+| Table VI | operator: rev7/cohort64_*.npz, rev7/cohort_controls_summary.json and rev7/consumer_summary.json. |
+| Table VII | update: results/service_summary_matched.json and results/service_summary_timing_followup_matched.json; underlying records in service_confirmation_matched/ and service_timing_followup_matched/. |
+| Table VIII | operator: native_20261030/results/native_ann/*confirmation/summary.json and outputs.npz. |
+| Table IX | update: results/update_confirmation/*/summary.json and before/after arrays; results/update_exact/ holds exact-neighbor controls. |
+| Figure 1 | operator: figures/figure1_certificate.json and figures/figure1_image_provenance.json. |
+| Figure 2 | Conceptual paired-audit architecture; no measured curve or numerical aggregate. |
+| Figure 3 | operator: timing/scale_132460_timings.json, all64 original queries. |
+| Figure 4 | operator: results/rev3/superglobal_*_test_queries.json. |
+| Figure 5 | operator: figures/figure5_cases.json and figures/figure5_image_provenance.json. |
+| Figure 6 | operator: visual/*.npz; replaced top-ten members versus partition AP minus full-cohort AP. |
+
+
 ## Installation
 
 Use Python 3.12 and run commands from the repository root. The reference environment used PyTorch 2.5.1, CUDA 12.1 for optional encoder training, and two CPU threads for retrieval experiments.
