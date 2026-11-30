@@ -6,7 +6,7 @@ from concurrent.futures import ThreadPoolExecutor
 from contextlib import contextmanager,nullcontext
 import argparse,hashlib,json,sqlite3,sys,threading,time
 import numpy as np
-from audit_updates import load,native,build,canonical,root,previous
+from verify_updates import load,native,build,canonical,root,previous
 import hnsw_observer
 
 class RWLock:

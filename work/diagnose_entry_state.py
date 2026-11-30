@@ -3,7 +3,7 @@ for name in ['OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS']: os.env
 from pathlib import Path
 import json
 import numpy as np
-from audit_updates import load,build,root
+from verify_updates import load,build,root
 import hnsw_observer
 
 rows=[]

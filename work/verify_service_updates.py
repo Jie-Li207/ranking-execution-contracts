@@ -3,7 +3,7 @@ for name in ['OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS']: os.env
 from pathlib import Path
 import argparse,json,sys
 import numpy as np
-from audit_updates import load,build,native,canonical,root
+from verify_updates import load,build,native,canonical,root
 
 p=argparse.ArgumentParser(); p.add_argument('--dataset',choices=['sift','t2i'],required=True); p.add_argument('--scale',type=int,default=100000); p.add_argument('--phase',choices=['development','confirmation','timing_followup'],default='development'); p.add_argument('--wrapper',choices=['native','matched'],default='native'); args=p.parse_args()
 out=root/'results'/('service_'+args.phase+('_matched' if args.wrapper=='matched' else ''))/f'{args.dataset}_{args.scale}'
