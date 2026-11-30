@@ -8,7 +8,7 @@ import time
 import numpy as np
 import torch
 from types import SimpleNamespace
-from audit_reranking_grid import unit, load_sources
+from verify_reranking_grid import unit, load_sources
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'results/rev7'
 torch.set_num_threads(2)

@@ -2,7 +2,7 @@ from pathlib import Path
 import json
 import numpy as np
 import torch
-from audit_reranking_grid import unit, load_sources
+from verify_reranking_grid import unit, load_sources
 from contract_checks import compare_outputs, rewrite_decision
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'results/rev7'

@@ -18,7 +18,7 @@ STUDY = ROOT
 OUT = ROOT / 'results/rev10/sqlite_service_v2'
 OUT.mkdir(exist_ok=True)
 sys.path.insert(0, str(STUDY / 'work'))
-import audit_reranking_grid as upstream
+import verify_reranking_grid as upstream
 upstream.ROOT = STUDY
 torch.set_num_threads(2)
 threadpool_limits(2)

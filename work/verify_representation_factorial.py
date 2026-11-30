@@ -15,7 +15,7 @@ from threadpoolctl import threadpool_limits
 ROOT = Path(os.environ.get('ICDE_STUDY_ROOT', str(Path(__file__).resolve().parents[1])))
 STUDY = ROOT
 sys.path.insert(0, str(STUDY / 'work'))
-import audit_reranking_grid as upstream
+import verify_reranking_grid as upstream
 upstream.ROOT = STUDY
 OUT = ROOT / 'results/rev10'
 torch.set_num_threads(2)

@@ -4,6 +4,10 @@ Core implementation for rooted candidate selection, graph reranking, cohort depe
 
 Code and numerical evidence are provided in the [research artifact](https://github.com/Jie-Li207/ranking-execution-contracts/releases/tag/research-artifact). Download [operator results](https://github.com/Jie-Li207/ranking-execution-contracts/releases/download/research-artifact/retrieval-contracts-operator-results.zip) for rooted selection, reranking, cohort and cross-budget experiments, and [native update results](https://github.com/Jie-Li207/ranking-execution-contracts/releases/download/research-artifact/retrieval-contracts-update-results.zip) for adjacency-read certificates and matched-interface cache workloads. Both evidence archives are needed to inspect all results in the paper. The [core source ZIP](https://github.com/Jie-Li207/ranking-execution-contracts/releases/download/research-artifact/retrieval-contracts-code.zip) contains no data, model weights or generated results.
 
+## Service and traversal source
+
+The experiment source covers Flat certificates, the matched SQLite/HNSW service, and independent replay of the native traversal. Build prerequisites, experiment entry points and required external inputs are described in the [experiment source guide](EXPERIMENTS.md).
+
 ## Paper-to-artifact map
 
 Use both result archives. Paths below are relative to the indicated extracted archive; the operator archive also contains the machine-readable `manuscript_evidence_map.json`. Older maps under `provenance/` describe earlier displays and are retained only for traceability.
@@ -35,7 +39,7 @@ Use Python 3.12 and run commands from the repository root. The reference environ
 python -m venv .venv
 python -m pip install -r requirements.txt
 python prepare.py
-python work/audit_enumeration.py
+python work/verify_enumeration.py
 ```
 
 Activate `.venv` before the installation command (`.venv\Scripts\activate` on Windows; `source .venv/bin/activate` on Linux). `prepare.py` downloads pinned upstream source files, verifies SHA256 hashes, and writes the experiment configurations. `--config-only` writes configurations without downloads. The first enumeration run checks 200 small graphs against exhaustive entity-subset search; it does not require a dataset. Running it again after graph construction evaluates all available graph conditions.
@@ -52,7 +56,7 @@ Run from the repository root after installation. A C++17 toolchain is required (
 python work/prepare_updates.py
 python work/prepare_native.py
 python work/acquire_native_inputs.py
-python work/audit_native_ann.py --backend hnswlib --scale 100000 --phase development
+python work/verify_native_ann.py --backend hnswlib --scale 100000 --phase development
 python work/acquire_t2i_ranges.py
 python work/prepare_observer.py
 cd work/native_observer
@@ -63,12 +67,12 @@ cd ../..
 Public downloads verify frozen SHA256 hashes. The two 100k-input files total about161MB; the optional1M gallery prefix is about801MB. No raw data, weights, compiled extension, or index is committed. Sources downloaded at runtime retain their upstream license; hnswlib is Apache2.0. Keep all work on a drive with several GB free. By default the update study and the prior native study share the repository root. `ICDE_UPDATE_ROOT` and `ICDE_NATIVE_ROOT` may select existing workspaces; the compiled observer must be under the selected update root's `work/native_observer` directory.
 
 ```bash
-python work/audit_updates.py --dataset t2i --seed 20261030
-python work/audit_updates.py --dataset t2i --seed 20261031
-python work/audit_updates.py --dataset t2i --seed 20261032
-python work/audit_updates.py --dataset sift --seed 20261030
-python work/audit_updates.py --dataset sift --seed 20261031
-python work/audit_updates.py --dataset sift --seed 20261032
+python work/verify_updates.py --dataset t2i --seed 20261030
+python work/verify_updates.py --dataset t2i --seed 20261031
+python work/verify_updates.py --dataset t2i --seed 20261032
+python work/verify_updates.py --dataset sift --seed 20261030
+python work/verify_updates.py --dataset sift --seed 20261031
+python work/verify_updates.py --dataset sift --seed 20261032
 python work/benchmark_updates.py --dataset t2i --phase confirmation --protocol results/service_confirmation_protocol.json
 python work/benchmark_updates.py --dataset sift --phase confirmation --protocol results/service_confirmation_protocol.json
 python work/verify_service_updates.py --dataset t2i --phase confirmation
@@ -79,7 +83,7 @@ The SIFT seed20261030 audit reuses the original100k native index built above. Th
 
 ```bash
 python work/acquire_t2i_ranges.py --million
-python work/audit_updates.py --dataset t2i --scale 1000000
+python work/verify_updates.py --dataset t2i --scale 1000000
 python work/benchmark_updates.py --dataset t2i --scale 1000000 --phase confirmation --protocol results/service_scale_protocol.json
 python work/verify_service_updates.py --dataset t2i --scale 1000000 --phase confirmation
 python work/exact_update_reference.py --dataset sift
@@ -106,15 +110,15 @@ This extension starts from public SIFT1M descriptors, independently of the entit
 ```bash
 python work/prepare_native.py
 python work/acquire_native_inputs.py
-python work/audit_native_ann.py --backend faiss --scale 100000 --phase development
-python work/audit_native_ann.py --backend faiss --scale 100000 --phase confirmation
-python work/audit_native_ann.py --backend hnswlib --scale 100000 --phase development
-python work/audit_native_ann.py --backend hnswlib --scale 100000 --phase confirmation
-python work/audit_native_ann.py --backend faiss_sq8 --scale 1000000 --phase development
-python work/audit_native_ann.py --backend faiss_sq8 --scale 1000000 --phase confirmation
-python work/audit_native_ann.py --backend hnswlib --scale 1000000 --phase development
-python work/audit_native_ann.py --backend hnswlib --scale 1000000 --phase confirmation
-python work/audit_budget_guard.py
+python work/verify_native_ann.py --backend faiss --scale 100000 --phase development
+python work/verify_native_ann.py --backend faiss --scale 100000 --phase confirmation
+python work/verify_native_ann.py --backend hnswlib --scale 100000 --phase development
+python work/verify_native_ann.py --backend hnswlib --scale 100000 --phase confirmation
+python work/verify_native_ann.py --backend faiss_sq8 --scale 1000000 --phase development
+python work/verify_native_ann.py --backend faiss_sq8 --scale 1000000 --phase confirmation
+python work/verify_native_ann.py --backend hnswlib --scale 1000000 --phase development
+python work/verify_native_ann.py --backend hnswlib --scale 1000000 --phase confirmation
+python work/verify_budget_guard.py
 python work/benchmark_budget_service.py
 python work/benchmark_budget_service.py --cache-bytes 65536
 python work/benchmark_budget_service.py --cache-bytes 65536 --invalid-only
@@ -133,14 +137,14 @@ The evidence archive adds `native_20261030/`, including development and confirma
 
 | Component | Entry points |
 |---|---|
-| Exact directed selection and optimal-set diagnostics | `work/enumeration_oracle.py`, `work/directed_objective_core.py`, `work/audit_enumeration.py` |
-| Undirected flow formulation | `work/undirected_tree_oracle_tight.py`, `work/undirected_objective_audit_tight.py` |
-| Bounded expansion and physical plans | `work/lazy_coherence_plan.py`, `work/benchmark_prefix_plan_v3.py`, `work/benchmark_native_retrieval.py` |
-| Original cached-input retrieval | `work/convert_author_cache.py`, `work/author_cache_reproduction.py`, `work/author_objective_audit.py` |
-| Calibration and ranking controls | `work/audit_ranking_controls.py`, `work/audit_joint_calibration.py`, `work/audit_structure.py` |
+| Exact directed selection and optimal-set diagnostics | `work/enumeration_oracle.py`, `work/directed_objective_core.py`, `work/verify_enumeration.py` |
+| Undirected flow formulation | `work/undirected_tree_oracle_tight.py`, `work/undirected_objective_validation_tight.py` |
+| Bounded expansion and physical plans | `work/lazy_coherence_plan.py`, `work/benchmark_prefix_plan.py`, `work/benchmark_native_retrieval.py` |
+| Original cached-input retrieval | `work/convert_author_cache.py`, `work/author_cache_reproduction.py`, `work/author_objective_validation.py` |
+| Calibration and ranking controls | `work/verify_ranking_controls.py`, `work/verify_joint_calibration.py`, `work/verify_structure.py` |
 | SuperGlobal transfer and visual controls | `work/run_superglobal.py`, `work/run_superglobal_visual.py` |
-| Diffusion, cache scope, and cohort partitions | `work/audit_diffusion.py`, `work/audit_cohort_partitions.py` |
-| Split integrity and image quality | `work/audit_holdout.py`, `work/audit_image_quality.py`, `work/analyze_image_quality.py` |
+| Diffusion, cache scope, and cohort partitions | `work/verify_diffusion.py`, `work/verify_cohort_partitions.py` |
+| Split integrity and image quality | `work/verify_holdout.py`, `work/verify_image_quality.py`, `work/analyze_image_quality.py` |
 
 The remaining scripts construct the matched-input baselines, encode public images, or run the low-label controls needed by these experiments. Output directory names preserve the experiment identifiers used during the study.
 
@@ -151,13 +155,13 @@ The remaining scripts construct the matched-input baselines, encode public image
 After obtaining the WikiDiverse descriptors and author caches using the commands below, run the following sequentially with two CPU threads:
 
 ```bash
-python work/audit_reranking_grid.py --mode multimodal
-python work/audit_reranking_grid.py --mode text
-python work/audit_entity_cohorts.py
-python work/audit_transfer_caches.py
-python work/audit_cohort_numerics.py
-python work/audit_relational_consumer.py
-python work/audit_neutralization.py
+python work/verify_reranking_grid.py --mode multimodal
+python work/verify_reranking_grid.py --mode text
+python work/verify_entity_cohorts.py
+python work/verify_transfer_caches.py
+python work/verify_cohort_numerics.py
+python work/verify_relational_consumer.py
+python work/verify_neutralization.py
 python work/benchmark_entity_cohorts.py
 python work/verify_contract_results.py results/rev7
 ```
@@ -183,7 +187,7 @@ After the WikiDiverse acquisition, encoding and entity-cohort commands below, ru
 ```bash
 python work/prepare_followup.py
 python work/encode_independent_features.py
-python work/audit_representation_factorial.py
+python work/verify_representation_factorial.py
 python work/benchmark_sqlite_cache.py
 ```
 
@@ -196,7 +200,7 @@ The SQLite runner executes Cheb-GR on actual cache misses, writes result rows an
 The traversal-to-sort admission check uses `0 <= edge_weight <= parent_score` without a positive tolerance. A previous `1e-7` relaxation admitted a two-entity counterexample. Source and numerical records from that version remain in the historical evidence archive. The corrected guard is conservative about self-edges: their rounding overshoots can cause fallback even when ignoring the self-edge would be safe.
 
 ```bash
-python work/audit_strict_guard.py evidence/repeat_20261029/native_traces --output results/strict_guard_verification.json
+python work/verify_strict_guard.py evidence/repeat_20261029/native_traces --output results/strict_guard_verification.json
 ```
 
 Run `prepare.py` first to fetch the pinned native traversal used by this check. The audit extracts the actual guard and flat-selection function from the public runner, checks three tolerance counterexamples, replays 358 saved native traces including every fallback query, and checks 4,000 synthetic prefixes. The operator-results evidence also contains fresh native/compiled latency measurements with the strict guard; the table exporter selects those measurements when present. These follow-up measurements preserve the original query subset and repetition protocol and do not overwrite the historical measurements.
@@ -243,20 +247,20 @@ python work/convert_author_cache.py WikiMEL
 python work/convert_author_cache.py RichpediaMEL
 python work/author_cache_reproduction.py WikiMEL
 python work/author_cache_reproduction.py RichpediaMEL
-python work/author_objective_audit.py WikiMEL --mode 3
-python work/author_objective_audit.py RichpediaMEL --mode 3
-python work/author_objective_audit.py WikiMEL --mode 4
-python work/author_objective_audit.py RichpediaMEL --mode 4
-python work/audit_enumeration.py
-python work/undirected_objective_audit_tight.py --input results/author_objective/WikiMEL_author3_t0.6_nall --limit 128
-python work/undirected_objective_audit_tight.py --input results/author_objective/RichpediaMEL_author3_t0.6_nall --limit 128
+python work/author_objective_validation.py WikiMEL --mode 3
+python work/author_objective_validation.py RichpediaMEL --mode 3
+python work/author_objective_validation.py WikiMEL --mode 4
+python work/author_objective_validation.py RichpediaMEL --mode 4
+python work/verify_enumeration.py
+python work/undirected_objective_validation_tight.py --input results/author_objective/WikiMEL_author3_t0.6_nall --limit 128
+python work/undirected_objective_validation_tight.py --input results/author_objective/RichpediaMEL_author3_t0.6_nall --limit 128
 python work/benchmark_native_retrieval.py WikiMEL
 python work/benchmark_native_retrieval.py RichpediaMEL
-python work/audit_native_trace.py
-python work/audit_native_coverage.py
+python work/verify_native_trace.py
+python work/verify_native_coverage.py
 ```
 
-For threshold sensitivity, run each dataset/mode combination again with `--threshold 0.55 --limit 256` and `--threshold 0.65 --limit 256`, then rerun `audit_enumeration.py`. The primary threshold is 0.6; budgets are 1, 5, 10, and 20. Threshold subsets use the first 256 SHA256-ordered query IDs.
+For threshold sensitivity, run each dataset/mode combination again with `--threshold 0.55 --limit 256` and `--threshold 0.65 --limit 256`, then rerun `verify_enumeration.py`. The primary threshold is 0.6; budgets are 1, 5, 10, and 20. Threshold subsets use the first 256 SHA256-ordered query IDs.
 
 Canonical directed outcomes are written to `results/enumerated/`. Initial MILP outcomes remain in `results/author_objective/` or `results/objective_v2/`; a zero reported gap alone is not used to certify the final directed reference. Enumeration checks all subsets of at most ten roots. Undirected timeouts remain unresolved and must not be counted as exact solutions. The strict/tie comparison guard is 1e-7.
 
@@ -274,27 +278,27 @@ python work/baseline_lexical.py
 python work/baseline_dense.py
 python work/fusion_controls.py
 python work/fewshot_fusion_baseline.py
-python work/coherence_operator_audit.py
+python work/coherence_operator_validation.py
 python work/wikimel_baseline_lexical.py
 python work/wikimel_baseline_dense.py
 python work/wikimel_fusion_controls.py
 python work/wikimel_fewshot_fusion_baseline.py
-python work/wikimel_coherence_operator_audit.py
+python work/wikimel_coherence_operator_validation.py
 python work/validate_fastmel_backend.py
 python work/fastmel_lowshot.py --budget 128 --seed 101 --epochs 30
 python work/fastmel_lowshot_resumable.py --budget 128 --seed 102 --epochs 30
 python work/fastmel_lowshot.py --budget 128 --seed 103 --epochs 30
-python work/objective_replication_v2.py --dataset wikidiverse --roots native3
-python work/objective_replication_v2.py --dataset wikimel --roots native3
-python work/objective_replication_v2.py --dataset wikidiverse --roots paper4
-python work/objective_replication_v2.py --dataset wikidiverse --roots fast128
+python work/objective_replication.py --dataset wikidiverse --roots native3
+python work/objective_replication.py --dataset wikimel --roots native3
+python work/objective_replication.py --dataset wikidiverse --roots paper4
+python work/objective_replication.py --dataset wikidiverse --roots fast128
 python work/objective_replication_fast_seeds.py --dataset wikidiverse --roots fast128 --fast-seed 101 --limit 256
 python work/objective_replication_fast_seeds.py --dataset wikidiverse --roots fast128 --fast-seed 102 --limit 256
 python work/objective_replication_fast_seeds.py --dataset wikidiverse --roots fast128 --fast-seed 103 --limit 256
-python work/audit_enumeration.py
-python work/audit_ranking_controls.py
-python work/audit_joint_calibration.py
-python work/audit_structure.py
+python work/verify_enumeration.py
+python work/verify_ranking_controls.py
+python work/verify_joint_calibration.py
+python work/verify_structure.py
 ```
 
 The low-label control uses 128 identical query labels per seed, batch size 8, and 30 fixed epochs without test-based tuning. It uses the released FAST-MEL pooling class with a native CLIP backend. This is an explicitly adapted low-label control, not a bitwise reproduction of the authors' batch-64 training. Seed 102 used the resumable path after a native runtime failure; that recovery path is retained. Checkpoints are local outputs and are excluded from version control.
@@ -304,11 +308,11 @@ Calibration is fitted on the specified training subset; control choices use the 
 ## Physical plans
 
 ```bash
-python work/benchmark_prefix_plan_v3.py --dataset wikidiverse --scale 8192 --queries 32
-python work/benchmark_prefix_plan_v3.py --dataset wikidiverse --scale 32768 --queries 32
-python work/benchmark_prefix_plan_v3.py --dataset wikidiverse --queries 32
-python work/benchmark_prefix_plan_v3.py --dataset wikidiverse --queries 64
-python work/benchmark_prefix_plan_v3.py --dataset wikimel --queries 64
+python work/benchmark_prefix_plan.py --dataset wikidiverse --scale 8192 --queries 32
+python work/benchmark_prefix_plan.py --dataset wikidiverse --scale 32768 --queries 32
+python work/benchmark_prefix_plan.py --dataset wikidiverse --queries 32
+python work/benchmark_prefix_plan.py --dataset wikidiverse --queries 64
+python work/benchmark_prefix_plan.py --dataset wikimel --queries 64
 ```
 
 Runs use three interleaved repetitions and retain per-query timings and ordered-output checks. Use the same 32 queries across scales for the matched scaling comparison. The 64-query full-corpus run is a separate workload. CPU threads, Faiss BLAS switching, cache state, candidate budgets, and ties are controlled. Timings are hardware dependent. Native cached-input latency excludes raw image encoding and caption generation; isolated graph-stage latency must not be described as end-to-end speedup.
@@ -318,15 +322,15 @@ Runs use three interleaved repetitions and retain per-query timings and ordered-
 ```bash
 python work/encode_wikidiverse_test.py
 python work/run_superglobal.py
-python work/audit_holdout.py
-python work/audit_image_quality.py
+python work/verify_holdout.py
+python work/verify_image_quality.py
 python work/analyze_image_quality.py
 python work/fetch_visual_inputs.py
 python work/run_superglobal_visual.py
-python work/audit_diffusion.py --dataset oxford5k --certified
-python work/audit_diffusion.py --dataset paris6k --certified
-python work/audit_cohort_partitions.py --dataset oxford5k --certified
-python work/audit_cohort_partitions.py --dataset paris6k --certified
+python work/verify_diffusion.py --dataset oxford5k --certified
+python work/verify_diffusion.py --dataset paris6k --certified
+python work/verify_cohort_partitions.py --dataset oxford5k --certified
+python work/verify_cohort_partitions.py --dataset paris6k --certified
 ```
 
 SuperGlobal uses the pinned released reranking stages with 400 candidates, nine neighbors excluding self, and beta 0.15. Text-only and normalized text/image concatenation are both reported. The initial cosine ranking, descriptor augmentation, and complete reranking share identical frozen descriptors and candidates. This transfers the reranker; it does not reproduce the trained SuperGlobal encoder. Oxford/Paris use the original public Siamac descriptors as visual controls, not newly trained zero-shot features.
