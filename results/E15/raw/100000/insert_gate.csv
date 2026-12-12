@@ -1,0 +1,7 @@
+scale,seed,check,condition,events,violations
+100000,20261030,P3_a_prefix,append_10000,143952,0
+100000,20261030,P3_b_prune_rewrite,append_10000,7871,0
+100000,20261030,P3_unchanged_writes,append_10000,1001,0
+100000,20261030,P3_changed_old_lists,append_10000,151823,0
+100000,20261030,P3_reconciled_shadow_lists,append_10000,1123957,0
+100000,20261030,P3_insertions,append_10000,10000,0

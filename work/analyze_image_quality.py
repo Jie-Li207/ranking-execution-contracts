@@ -4,7 +4,7 @@ r = Path(__file__).resolve().parents[1]
 p = r / 'results/rev4/image_quality_audit.json'
 audit = json.loads(p.read_text(encoding='utf-8'))
 for m in audit['clean_metrics']:
-    rows = json.loads((r / f'results/rev3/superglobal_{m['mode']}_test_queries.json').read_text())
+    rows = json.loads((r / f'results/rev3/superglobal_{m["mode"]}_test_queries.json').read_text())
     chosen = [rows[i] for i in audit['clean_indices']]
     groups = {}
     for x in chosen:

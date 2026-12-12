@@ -1,0 +1,59 @@
+{
+  "sources_and_binaries_sha256": {
+    "./r3/e15/instrument.py": "91191d3a64e29b0dfad06e1e71434c6061030ddab106c8b31aa92b2a81075581",
+    "./r3/e15/prepare.py": "7173cb9bed830634389653e2c98cae97d6e062dddbc2383a587c74d5cd008b9f",
+    "./r3/e15/run.py": "e5973332982a976d6665fc5483364dbc998fef31b2c6a7d8f37cf27ec5eec3e0",
+    "./r3/e15/verify.py": "4cd72fd77f3ef1d5310cfa0f940187a95c8461001352ae98157204e8d4bf9ea6",
+    "./r3/e15/probes.hpp": "7427338d2a135e19d79ae90ac50cf3eac8d6efb9d0683a2dcaf36059c85d8492",
+    "./r3/e15/conformance.cpp": "c880e124566e0fc9cd5a1fc1ac73541dc70c84568da742ae817b27a96900f21a",
+    "./outputs/native/instrument.py": "8466256be5870b80309b6e9ca0dcd163e5807e2ecebddfd54933999af9f78d30",
+    "./outputs/native/guards.hpp": "ecaf0679f99d0ce4b024ed70d3c61ca9c02c76251495bb8c57ee63d78a010c73",
+    "./outputs/native/metric.hpp": "ceef68cd4eb42afa074e008275687499ab9b3f0b3f6262e1efae172de4bb80be",
+    "./outputs/native/native_common.hpp": "2d3b2084168d69b32ec5110c59aae18974bca06f9130db376568e296bcd5692e",
+    "./work/r3_e15/e15_native": "29e12fc96af36f22a31c353c848284021c08806781099074148c6aadbc23b46c",
+    "./work/r3_e15/e15_trace": "9c5deec17a018dbffcc04001a44a17c4523f103008576f0e7894db57cb87b0a2",
+    "prior/work/hnswlib-0.8.0/hnswlib/bruteforce.h": "da1f179e99d8e5a4c39b5db0c681bccf3c63e797aaa4982620519f8e001cb2c6",
+    "prior/work/hnswlib-0.8.0/hnswlib/hnswalg.h": "0fb2c1b1d3aae1ea959b536f96844f3f3ae6a2f32ce063f2c31f93d84a7e5c32",
+    "prior/work/hnswlib-0.8.0/hnswlib/hnswlib.h": "54403db81f55fd28246114c5c9f683e663a2a55ad64903b56578c73e6db5ad2c",
+    "prior/work/hnswlib-0.8.0/hnswlib/space_ip.h": "6a89b5275527fe3592a9b02ea4fc50293fdc68cbd9f7c1ec13683581e1ebbaf7",
+    "prior/work/hnswlib-0.8.0/hnswlib/space_l2.h": "c599d024657896412250b4fde1a95e39f8bc55cccd263f36c8948fa35779edf1",
+    "prior/work/hnswlib-0.8.0/hnswlib/stop_condition.h": "930da73eead77dff0c8c9f3281c5d12250051c90ef98fcfbab8f5f307bdae8d9",
+    "prior/work/hnswlib-0.8.0/hnswlib/visited_list_pool.h": "8e5bab8d12b5ef26e3b603b656b8a1acba6738498d1d98f44c9fdb1cb0e25110",
+    "./work/r3_e15/observed/hnswlib/bruteforce.h": "da1f179e99d8e5a4c39b5db0c681bccf3c63e797aaa4982620519f8e001cb2c6",
+    "./work/r3_e15/observed/hnswlib/hnswalg.h": "a5f4b8c82e3fd93524b25da35516dba739a3e6af4a365fc7d3bcbc913947d93b",
+    "./work/r3_e15/observed/hnswlib/hnswlib.h": "54403db81f55fd28246114c5c9f683e663a2a55ad64903b56578c73e6db5ad2c",
+    "./work/r3_e15/observed/hnswlib/space_ip.h": "6a89b5275527fe3592a9b02ea4fc50293fdc68cbd9f7c1ec13683581e1ebbaf7",
+    "./work/r3_e15/observed/hnswlib/space_l2.h": "c599d024657896412250b4fde1a95e39f8bc55cccd263f36c8948fa35779edf1",
+    "./work/r3_e15/observed/hnswlib/stop_condition.h": "930da73eead77dff0c8c9f3281c5d12250051c90ef98fcfbab8f5f307bdae8d9",
+    "./work/r3_e15/observed/hnswlib/visited_list_pool.h": "8e5bab8d12b5ef26e3b603b656b8a1acba6738498d1d98f44c9fdb1cb0e25110"
+  },
+  "input_sha256": {
+    "prior/work/data/queries.fbin": "4b9aabc321ca42a674d5854d1f95347deb902c489c7b49b34e38960f60dad784",
+    "prior/work/data/base.fbin": "ea9d07246273aaf1ee255894ccab314e14f6a276fb53b4c697611d003fa3b67b",
+    "prior/work/data/1000000_20261030.index": "7010f7fddde6cf31a631b8d7d998685c1c8ed5f01e4fee2e989e0e7a537a4147",
+    "prior/work/data/100000_20261030.index": "bc935b26b225be49cf5201f444f679584e55e0c434b27d77a2e0b2aea63d7c65",
+    "work/large/input/e15_1010000.fbin": "c067480a72555ce7a6f5eb95ee4955c932a424219324293d5fc76f3861e1913f",
+    "prior/work/data/dev.raw": "2a58b67ac7e2693aad766303f00f9b42dfeb9c5cf64f696e4ee8b3a277e04c04",
+    "prior/work/data/dev_ids.txt": "a9b5b5c15293cf8d881cd789e5b76929169d4fdb7bb926cd0e551b813cd215b0",
+    "prior/work/data/confirm.raw": "6a8097a8ef56ad75645f791e9b6b6ecc5b2966f73b346e2a790feea7cd1236e1",
+    "prior/work/data/confirm_ids.txt": "5c4894ac161b911848ff41446177a1b3bf62e90570e4f71fae349926809b5446",
+    "prior/work/data/attr.raw": "5f93f857360cb93c170edfdffbe86330d26ec96e625914ce3a26516d3731f7a5",
+    "prior/work/data/del100000.raw": "c2cd3fe4b4370264da330144925b913eb29663c5098e44d6324e1cd74eb8bcae",
+    "prior/work/data/del1000000.raw": "18c51f6acdb15d5988b36b85b1abd97ae0d953a4b8f262c7cd1bb793b478ebb1"
+  },
+  "compiler": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "compile_flags": [
+    "-std=c++17",
+    "-O3",
+    "-march=native",
+    "-pthread"
+  ],
+  "git_commit": "918bdd0dc36be43b3a522e6db2f2e9b25b3859ae",
+  "preregistration_commit": "16ac624da4b0fd62eea072dff128cf36d4f31140",
+  "environment": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  }
+}

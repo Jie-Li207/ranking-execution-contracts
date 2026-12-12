@@ -1,0 +1,2 @@
+base_n,k,ef,build_seed,seed,e0,fresh_e0,scanned,A,old_eval,B0,B1,B2,B2R,answer_equal,source,prune_was,prune_now,tau,floor,append_distance,cached_top1,fresh_top1,affected_old_lists
+1024,10,128,20261030,3,281,281,132,390,983,0,0,1,0,0,67,0,0,0.875320076942,0.875,0.875150024891,26,1024,16

@@ -1,0 +1,17 @@
+/usr/bin/python3.10 ./e20/run.py --pool confirm --data prior/work/data --headers prior/work/hnswlib-0.8.0 --sealed ./results/E15/input_sha256.json --scratch runtime/r4-e20/confirm --raw work/replay/raw/E20 --out ./results/E20 --cpu 3
+/usr/bin/python3.10 -B ./r3/e15/instrument.py prior/work/hnswlib-0.8.0/hnswlib runtime/r4-e20/confirm/observed/hnswlib
+g++-11 -std=c++17 -O3 -march=native -pthread -fvisibility=hidden -fPIC -Iprior/work/hnswlib-0.8.0 -I./outputs/native -I./r3/e15 ./e20/record.cpp -o runtime/r4-e20/confirm/upstream
+g++-11 -std=c++17 -O3 -march=native -pthread -fvisibility=hidden -fPIC -DOBSERVE -Iruntime/r4-e20/confirm/observed -I./outputs/native -I./r3/e15 ./e20/record.cpp -o runtime/r4-e20/confirm/record
+git 6da1dec40f0b6b63a30731cb697adc5c13b8d771
+runtime/r4-e20/confirm/upstream prior/work/data/100000_20261030.index prior/work/data/confirm.raw prior/work/data/attr.raw prior/work/data/del100000.raw plain work/replay/raw/E20
+runtime/r4-e20/confirm/record prior/work/data/100000_20261030.index prior/work/data/confirm.raw prior/work/data/attr.raw prior/work/data/del100000.raw plain work/replay/raw/E20 --emit-all
+runtime/r4-e20/confirm/upstream prior/work/data/100000_20261030.index prior/work/data/confirm.raw prior/work/data/attr.raw prior/work/data/del100000.raw delete_1pct work/replay/raw/E20
+runtime/r4-e20/confirm/record prior/work/data/100000_20261030.index prior/work/data/confirm.raw prior/work/data/attr.raw prior/work/data/del100000.raw delete_1pct work/replay/raw/E20 --emit-all
+runtime/r4-e20/confirm/upstream prior/work/data/100000_20261030.index prior/work/data/confirm.raw prior/work/data/attr.raw prior/work/data/del100000.raw attr_lt_5 work/replay/raw/E20
+runtime/r4-e20/confirm/record prior/work/data/100000_20261030.index prior/work/data/confirm.raw prior/work/data/attr.raw prior/work/data/del100000.raw attr_lt_5 work/replay/raw/E20 --emit-all
+/usr/bin/python3.10 -B ./e20/spec_replay.py --index prior/work/data/100000_20261030.index --attrs prior/work/data/attr.raw --deletes prior/work/data/del100000.raw --query-ids prior/work/data/confirm_ids.txt --raw work/replay/raw/E20 --out ./results/E20
+'runtime/python310/python.exe' -B r4/e20/check_previous.py outputs/RankingContracts_R3/results/E15/raw/100000 work/replay/raw/E20 r4/results/E20
+'runtime/python310/python.exe' -B r4/e20/audit/check_previous.py outputs/RankingContracts_R3/results/E15/raw/100000 work/replay/raw/E20 r4/results/E20
+'runtime/python/python.exe' -B r4/e20/audit/witnesses.py work/replay/raw/E20 r4/results/E20
+Review command: python -IB r4/service/release_replay.py r4/results/E20
+Audit git cd22a6c2023a604bd1179e3791ec3201ca45d31a

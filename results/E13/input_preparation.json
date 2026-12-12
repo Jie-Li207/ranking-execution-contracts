@@ -1,0 +1,20 @@
+{
+  "measurement": "Premeasurement deterministic input preparation",
+  "script": "r3/e13/inputs.py",
+  "command": "python3 r3/e13/inputs.py work/large/input prior/work/data",
+  "commit": "091768ac55d479083f2bcdd4a23c06c4a1d477c1",
+  "script_sha256": "4cb1463fa0be758d5c56085a8f44f736e0ab74c5b29e5b2ca1b05ea047f48146",
+  "attributes": {
+    "rows": 10016384,
+    "bytes": 10016384,
+    "sha256": "8f6ca3d57604c3b797a9730c91a881fe50857e878444e5a8a7050d1a4a95e39c",
+    "formula": "Big-endian SHA-256 of decimal ASCII label modulo ten. Complete previous attribute prefix matched."
+  },
+  "deletion": {
+    "rows": 100000,
+    "bytes": 400000,
+    "sha256": "8e1628379b8b4bf128f425be39a13719ffb5a9f640af6c1f88193fd9bc449e05",
+    "seed": 20261030,
+    "scheme": "Python random.Random(seed).sample(range(10000000),100000), little-endian uint32. The 0.1% draw uses the first 10000 labels."
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "sha256": "00d2c95d5e69edf36190a8e93792941cbf04d5a91dd16576d1393b0c25764bbc",
+  "engine": "unmodified hnswlib 0.8.0 + independent SQLite"
+}

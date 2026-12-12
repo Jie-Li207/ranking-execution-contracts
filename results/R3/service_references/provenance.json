@@ -1,0 +1,87 @@
+{
+  "results/E10/runs/1000000": {
+    "input_files": {
+      "runtime/tkde-service-inputs/1000000_20261030.index": "7010f7fddde6cf31a631b8d7d998685c1c8ed5f01e4fee2e989e0e7a537a4147",
+      "runtime/tkde-service-inputs/base.fbin": "ea9d07246273aaf1ee255894ccab314e14f6a276fb53b4c697611d003fa3b67b",
+      "runtime/tkde-service-inputs/queries.fbin": "4b9aabc321ca42a674d5854d1f95347deb902c489c7b49b34e38960f60dad784",
+      "runtime/r3-recovered-20261129/scratch/records_1000000_v1.sqlite": "c2f73a523a99ca8f931b3629efe2586e97b81477345453cdb5484e70ecdc1bc6"
+    },
+    "native_binaries": {
+      "runtime/tkde-service-py/lib/python3.10/site-packages/hnswlib.cpython-310-x86_64-linux-gnu.so": "2e3b61d8c98f445fa05f692597b667641a42daf64b6dcd11a5733832d6e1fc1b",
+      "prior/work/service_env/work/native_observer/hnsw_observer.cpython-310-x86_64-linux-gnu.so": "1fde9e30a23df9216bf3d0d7d081fff46e22edba0b95a5a51bb913d6a4582591",
+      "prior/work/semantics/beam/tkde_snapshot.cpython-310-x86_64-linux-gnu.so": "d59eced41db2b3dfbfb8c2ee7f280a8a8c14eeae4c0c2242cf3445e53910e969",
+      "runtime/r3-recovered-20261129/native/tkde_compact_service.cpython-310-x86_64-linux-gnu.so": "f747fdf3a24783758d7ff28be975e57d4a14e3eec36db28d08a79e1e40db5686"
+    },
+    "reference_code_sha256": "7dab224c244da3ed005a9966c31f0d881c5aa7ae85a4c8ccf5f008552e8e4ae2",
+    "service_query_order_file_sha256": "96fc9f87cfb61e8d8731f2691304e19d6e9ddccfcbbcdc3e092857ba75fd1ec1",
+    "completed_receipts_sha256": "4072b577853d150723c85fa7c6525cabab64f4984a1e90d83973a17aeca84c1f"
+  },
+  "results/E12/runs/100000": {
+    "input_files": {
+      "runtime/tkde-service-inputs/100000_20261030.index": "bc935b26b225be49cf5201f444f679584e55e0c434b27d77a2e0b2aea63d7c65",
+      "runtime/tkde-service-inputs/base.fbin": "ea9d07246273aaf1ee255894ccab314e14f6a276fb53b4c697611d003fa3b67b",
+      "runtime/tkde-service-inputs/queries.fbin": "4b9aabc321ca42a674d5854d1f95347deb902c489c7b49b34e38960f60dad784",
+      "runtime/r3-recovered-20261129/scratch/records_100000_v1.sqlite": "01f1c71b01c13c498d1217428381d3d56b3674de614fae78e66e2a8e774a4dba"
+    },
+    "native_binaries": {
+      "runtime/tkde-service-py/lib/python3.10/site-packages/hnswlib.cpython-310-x86_64-linux-gnu.so": "2e3b61d8c98f445fa05f692597b667641a42daf64b6dcd11a5733832d6e1fc1b",
+      "prior/work/service_env/work/native_observer/hnsw_observer.cpython-310-x86_64-linux-gnu.so": "1fde9e30a23df9216bf3d0d7d081fff46e22edba0b95a5a51bb913d6a4582591",
+      "prior/work/semantics/beam/tkde_snapshot.cpython-310-x86_64-linux-gnu.so": "d59eced41db2b3dfbfb8c2ee7f280a8a8c14eeae4c0c2242cf3445e53910e969",
+      "runtime/r3-recovered-20261129/native/tkde_compact_service.cpython-310-x86_64-linux-gnu.so": "f747fdf3a24783758d7ff28be975e57d4a14e3eec36db28d08a79e1e40db5686"
+    },
+    "reference_code_sha256": "7dab224c244da3ed005a9966c31f0d881c5aa7ae85a4c8ccf5f008552e8e4ae2",
+    "service_query_order_file_sha256": "96fc9f87cfb61e8d8731f2691304e19d6e9ddccfcbbcdc3e092857ba75fd1ec1",
+    "completed_receipts_sha256": "75a76eaead340ac6ce938de708f1920d1e8682377267b080f272c56ef939f0b1"
+  },
+  "results/E12/runs/1000000": {
+    "input_files": {
+      "runtime/tkde-service-inputs/1000000_20261030.index": "7010f7fddde6cf31a631b8d7d998685c1c8ed5f01e4fee2e989e0e7a537a4147",
+      "runtime/tkde-service-inputs/base.fbin": "ea9d07246273aaf1ee255894ccab314e14f6a276fb53b4c697611d003fa3b67b",
+      "runtime/tkde-service-inputs/queries.fbin": "4b9aabc321ca42a674d5854d1f95347deb902c489c7b49b34e38960f60dad784",
+      "runtime/r3-recovered-20261129/scratch/records_1000000_v1.sqlite": "c2f73a523a99ca8f931b3629efe2586e97b81477345453cdb5484e70ecdc1bc6"
+    },
+    "native_binaries": {
+      "runtime/tkde-service-py/lib/python3.10/site-packages/hnswlib.cpython-310-x86_64-linux-gnu.so": "2e3b61d8c98f445fa05f692597b667641a42daf64b6dcd11a5733832d6e1fc1b",
+      "prior/work/service_env/work/native_observer/hnsw_observer.cpython-310-x86_64-linux-gnu.so": "1fde9e30a23df9216bf3d0d7d081fff46e22edba0b95a5a51bb913d6a4582591",
+      "prior/work/semantics/beam/tkde_snapshot.cpython-310-x86_64-linux-gnu.so": "d59eced41db2b3dfbfb8c2ee7f280a8a8c14eeae4c0c2242cf3445e53910e969",
+      "runtime/r3-recovered-20261129/native/tkde_compact_service.cpython-310-x86_64-linux-gnu.so": "f747fdf3a24783758d7ff28be975e57d4a14e3eec36db28d08a79e1e40db5686"
+    },
+    "reference_code_sha256": "7dab224c244da3ed005a9966c31f0d881c5aa7ae85a4c8ccf5f008552e8e4ae2",
+    "service_query_order_file_sha256": "96fc9f87cfb61e8d8731f2691304e19d6e9ddccfcbbcdc3e092857ba75fd1ec1",
+    "completed_receipts_sha256": "0a5537da9b474f3faba015594bccc5003cabd123b9a2d704250415ca391df133"
+  },
+  "results/E14/runs/1000000": {
+    "input_files": {
+      "runtime/tkde-service-inputs/1000000_20261030.index": "7010f7fddde6cf31a631b8d7d998685c1c8ed5f01e4fee2e989e0e7a537a4147",
+      "runtime/tkde-service-inputs/base.fbin": "ea9d07246273aaf1ee255894ccab314e14f6a276fb53b4c697611d003fa3b67b",
+      "runtime/tkde-service-inputs/queries.fbin": "4b9aabc321ca42a674d5854d1f95347deb902c489c7b49b34e38960f60dad784",
+      "runtime/r3-recovered-20261129/scratch/records_1000000_v1.sqlite": "c2f73a523a99ca8f931b3629efe2586e97b81477345453cdb5484e70ecdc1bc6"
+    },
+    "native_binaries": {
+      "runtime/tkde-service-py/lib/python3.10/site-packages/hnswlib.cpython-310-x86_64-linux-gnu.so": "2e3b61d8c98f445fa05f692597b667641a42daf64b6dcd11a5733832d6e1fc1b",
+      "prior/work/service_env/work/native_observer/hnsw_observer.cpython-310-x86_64-linux-gnu.so": "1fde9e30a23df9216bf3d0d7d081fff46e22edba0b95a5a51bb913d6a4582591",
+      "prior/work/semantics/beam/tkde_snapshot.cpython-310-x86_64-linux-gnu.so": "d59eced41db2b3dfbfb8c2ee7f280a8a8c14eeae4c0c2242cf3445e53910e969",
+      "runtime/r3-recovered-20261129/native/tkde_compact_service.cpython-310-x86_64-linux-gnu.so": "f747fdf3a24783758d7ff28be975e57d4a14e3eec36db28d08a79e1e40db5686"
+    },
+    "reference_code_sha256": "7dab224c244da3ed005a9966c31f0d881c5aa7ae85a4c8ccf5f008552e8e4ae2",
+    "service_query_order_file_sha256": "96fc9f87cfb61e8d8731f2691304e19d6e9ddccfcbbcdc3e092857ba75fd1ec1",
+    "completed_receipts_sha256": "fec479933e11f4f5753a93c857b3cd8256dbe506e4804c9ed6406d536b1bd63e"
+  },
+  "results/E13/service_runs/10000000": {
+    "input_files": {
+      "runtime/r3-recovered-20261129/e13_inputs/t2i_10000000_20261030.index": "1ab3a9530c14d89c1f084675c1f6f4d7cd01749c238afb59f4cd1e055572c139",
+      "runtime/r3-recovered-20261129/e13_inputs/t2i_10016384.fbin": "356cab138b4d988cd9146655df45e1b1c09628cd28eb175dc6f4138fdfd68ae9",
+      "runtime/tkde-service-inputs/queries.fbin": "4b9aabc321ca42a674d5854d1f95347deb902c489c7b49b34e38960f60dad784",
+      "runtime/r3-recovered-20261129/scratch/records_10000000_v1.sqlite": "8d5364572889c8c2fcaeb6653cd9ad045d9912594c3b3225070050c43fa38e36"
+    },
+    "native_binaries": {
+      "runtime/tkde-service-py/lib/python3.10/site-packages/hnswlib.cpython-310-x86_64-linux-gnu.so": "2e3b61d8c98f445fa05f692597b667641a42daf64b6dcd11a5733832d6e1fc1b",
+      "prior/work/service_env/work/native_observer/hnsw_observer.cpython-310-x86_64-linux-gnu.so": "1fde9e30a23df9216bf3d0d7d081fff46e22edba0b95a5a51bb913d6a4582591",
+      "prior/work/semantics/beam/tkde_snapshot.cpython-310-x86_64-linux-gnu.so": "d59eced41db2b3dfbfb8c2ee7f280a8a8c14eeae4c0c2242cf3445e53910e969",
+      "runtime/r3-recovered-20261129/native/tkde_compact_service.cpython-310-x86_64-linux-gnu.so": "f747fdf3a24783758d7ff28be975e57d4a14e3eec36db28d08a79e1e40db5686"
+    },
+    "reference_code_sha256": "7dab224c244da3ed005a9966c31f0d881c5aa7ae85a4c8ccf5f008552e8e4ae2",
+    "service_query_order_file_sha256": "96fc9f87cfb61e8d8731f2691304e19d6e9ddccfcbbcdc3e092857ba75fd1ec1",
+    "completed_receipts_sha256": "05e674a2405791f3f30150b48cf807d263e406d12f72196305ab07c615ec7e2f"
+  }
+}

@@ -1,0 +1,29 @@
+cwd=.
+/usr/bin/python3 r3/e15/run.py --data prior/work/data --hnsw prior/work/hnswlib-0.8.0 --base work/large/input/e15_1010000.fbin --scratch work/r3_e15 --out outputs/RankingContracts_R3/results/E15
+/usr/bin/python3 ./r3/e15/prepare.py prior/work/data work/large/input/e15_1010000.fbin ./results/E15
+/usr/bin/python3 ./r3/e15/instrument.py prior/work/hnswlib-0.8.0/hnswlib ./work/r3_e15/observed/hnswlib
+g++ -std=c++17 -O3 -march=native -pthread -Iprior/work/hnswlib-0.8.0 -I./outputs/native ./r3/e15/conformance.cpp -o ./work/r3_e15/e15_native
+g++ -std=c++17 -O3 -march=native -pthread -DOBSERVE -I./work/r3_e15/observed -I./outputs/native ./r3/e15/conformance.cpp -o ./work/r3_e15/e15_trace
+./work/r3_e15/e15_native prior/work/data work/large/input/e15_1010000.fbin ./results/E15/raw/100000 100000 native
+./work/r3_e15/e15_trace prior/work/data work/large/input/e15_1010000.fbin ./results/E15/raw/100000 100000 trace
+./work/r3_e15/e15_trace prior/work/data work/large/input/e15_1010000.fbin ./results/E15/raw/100000 100000 delete
+./work/r3_e15/e15_trace prior/work/data work/large/input/e15_1010000.fbin ./results/E15/raw/100000 100000 insert
+./work/r3_e15/e15_native prior/work/data work/large/input/e15_1010000.fbin ./results/E15/raw/1000000 1000000 native
+./work/r3_e15/e15_trace prior/work/data work/large/input/e15_1010000.fbin ./results/E15/raw/1000000 1000000 trace
+./work/r3_e15/e15_trace prior/work/data work/large/input/e15_1010000.fbin ./results/E15/raw/1000000 1000000 delete
+./work/r3_e15/e15_trace prior/work/data work/large/input/e15_1010000.fbin ./results/E15/raw/1000000 1000000 insert
+cwd=.
+/usr/bin/python3 r3/e15/run.py --data prior/work/data --hnsw prior/work/hnswlib-0.8.0 --base work/large/input/e15_1010000.fbin --scratch work/r3_e15 --out outputs/RankingContracts_R3/results/E15
+/usr/bin/python3 ./r3/e15/prepare.py prior/work/data work/large/input/e15_1010000.fbin ./results/E15
+/usr/bin/python3 ./r3/e15/instrument.py prior/work/hnswlib-0.8.0/hnswlib ./work/r3_e15/observed/hnswlib
+g++ -std=c++17 -O3 -march=native -pthread -Iprior/work/hnswlib-0.8.0 -I./outputs/native ./r3/e15/conformance.cpp -o ./work/r3_e15/e15_native
+g++ -std=c++17 -O3 -march=native -pthread -DOBSERVE -I./work/r3_e15/observed -I./outputs/native ./r3/e15/conformance.cpp -o ./work/r3_e15/e15_trace
+git_commit=918bdd0dc36be43b3a522e6db2f2e9b25b3859ae
+./work/r3_e15/e15_native prior/work/data work/large/input/e15_1010000.fbin ./results/E15/raw/100000 100000 native
+./work/r3_e15/e15_trace prior/work/data work/large/input/e15_1010000.fbin ./results/E15/raw/100000 100000 trace
+./work/r3_e15/e15_trace prior/work/data work/large/input/e15_1010000.fbin ./results/E15/raw/100000 100000 delete
+./work/r3_e15/e15_trace prior/work/data work/large/input/e15_1010000.fbin ./results/E15/raw/100000 100000 insert
+./work/r3_e15/e15_native prior/work/data work/large/input/e15_1010000.fbin ./results/E15/raw/1000000 1000000 native
+./work/r3_e15/e15_trace prior/work/data work/large/input/e15_1010000.fbin ./results/E15/raw/1000000 1000000 trace
+./work/r3_e15/e15_trace prior/work/data work/large/input/e15_1010000.fbin ./results/E15/raw/1000000 1000000 delete
+./work/r3_e15/e15_trace prior/work/data work/large/input/e15_1010000.fbin ./results/E15/raw/1000000 1000000 insert

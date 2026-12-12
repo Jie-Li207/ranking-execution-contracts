@@ -1,0 +1,204 @@
+{
+  "superglobal": [
+    {
+      "mode": "text",
+      "n": 2078,
+      "lost": 273,
+      "gained": 28,
+      "delta_pp": -11.790182868142445
+    },
+    {
+      "mode": "multimodal",
+      "n": 2078,
+      "lost": 149,
+      "gained": 22,
+      "delta_pp": -6.111645813282002
+    }
+  ],
+  "clean": [
+    {
+      "mode": "text",
+      "queries": 1275,
+      "initial_R5": 0.5427450980392157,
+      "augmentation_R5": 0.4964705882352941,
+      "full_R5": 0.42196078431372547,
+      "full_gains": 22,
+      "full_losses": 176,
+      "full_minus_initial_pp": -12.07843137254902,
+      "full_minus_initial_CI95_pp": [
+        -14.351997621046738,
+        -9.927759668051902
+      ],
+      "bootstrap_clusters": 632,
+      "bootstrap_replicates": 2000,
+      "bootstrap_seed": 20261026
+    },
+    {
+      "mode": "multimodal",
+      "queries": 1275,
+      "initial_R5": 0.43058823529411766,
+      "augmentation_R5": 0.4117647058823529,
+      "full_R5": 0.3545098039215686,
+      "full_gains": 21,
+      "full_losses": 118,
+      "full_minus_initial_pp": -7.607843137254902,
+      "full_minus_initial_CI95_pp": [
+        -9.612706875800427,
+        -5.648086545461248
+      ],
+      "bootstrap_clusters": 632,
+      "bootstrap_replicates": 2000,
+      "bootstrap_seed": 20261026
+    }
+  ],
+  "SG0_delta_pp": {
+    "CC": -2.9296875,
+    "MC": -1.07421875,
+    "CR": -3.515625,
+    "MR": -2.05078125
+  },
+  "beta_checks": [
+    {
+      "mode": "text",
+      "M": 50,
+      "final_beta_values": [
+        0,
+        0.05,
+        0.15,
+        0.3
+      ],
+      "final_beta_outputs_equal": true,
+      "identity_top20_changes": 128
+    },
+    {
+      "mode": "text",
+      "M": 100,
+      "final_beta_values": [
+        0,
+        0.05,
+        0.15,
+        0.3
+      ],
+      "final_beta_outputs_equal": true,
+      "identity_top20_changes": 128
+    },
+    {
+      "mode": "text",
+      "M": 400,
+      "final_beta_values": [
+        0,
+        0.05,
+        0.15,
+        0.3
+      ],
+      "final_beta_outputs_equal": true,
+      "identity_top20_changes": 128
+    },
+    {
+      "mode": "multimodal",
+      "M": 50,
+      "final_beta_values": [
+        0,
+        0.05,
+        0.15,
+        0.3
+      ],
+      "final_beta_outputs_equal": true,
+      "identity_top20_changes": 128
+    },
+    {
+      "mode": "multimodal",
+      "M": 100,
+      "final_beta_values": [
+        0,
+        0.05,
+        0.15,
+        0.3
+      ],
+      "final_beta_outputs_equal": true,
+      "identity_top20_changes": 128
+    },
+    {
+      "mode": "multimodal",
+      "M": 400,
+      "final_beta_values": [
+        0,
+        0.05,
+        0.15,
+        0.3
+      ],
+      "final_beta_outputs_equal": true,
+      "identity_top20_changes": 128
+    }
+  ],
+  "diffusion": [
+    {
+      "dataset": "oxford5k",
+      "queries": 55,
+      "full_map_pct": 88.21355510735937,
+      "split_map_pct": 85.99023637802856,
+      "gallery_map_pct": 88.39223250810416,
+      "top1_changes": 8,
+      "set10_changes": 32
+    },
+    {
+      "dataset": "paris6k",
+      "queries": 55,
+      "full_map_pct": 94.95138285928395,
+      "split_map_pct": 95.00246068676091,
+      "gallery_map_pct": 93.89647010798654,
+      "top1_changes": 3,
+      "set10_changes": 25
+    }
+  ],
+  "latency": [
+    {
+      "dataset": "WikiDiverse",
+      "backend": "direct",
+      "plan": "eager_batch_native",
+      "median_ms": 85.91820000000001
+    },
+    {
+      "dataset": "WikiDiverse",
+      "backend": "direct",
+      "plan": "prefix_batch_flat",
+      "median_ms": 50.517849999999996
+    },
+    {
+      "dataset": "WikiDiverse",
+      "backend": "blas",
+      "plan": "eager_batch_native",
+      "median_ms": 41.15205
+    },
+    {
+      "dataset": "WikiDiverse",
+      "backend": "blas",
+      "plan": "prefix_batch_flat",
+      "median_ms": 40.7817
+    },
+    {
+      "dataset": "WikiMEL",
+      "backend": "native",
+      "plan": "native_eager",
+      "median_ms": 83.25354999999999
+    },
+    {
+      "dataset": "WikiMEL",
+      "backend": "native",
+      "plan": "compiled_prefix",
+      "median_ms": 82.85005000000001
+    },
+    {
+      "dataset": "RichpediaMEL",
+      "backend": "native",
+      "plan": "native_eager",
+      "median_ms": 124.61125
+    },
+    {
+      "dataset": "RichpediaMEL",
+      "backend": "native",
+      "plan": "compiled_prefix",
+      "median_ms": 124.0247
+    }
+  ]
+}

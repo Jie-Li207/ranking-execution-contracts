@@ -1,0 +1,15 @@
+{
+  "stage": "E12",
+  "checked_at": "2026-11-29T23:17:43.097327+08:00",
+  "grid_rows": 108,
+  "schedule_rows": 2160,
+  "verified": 2160,
+  "na_rows": 0,
+  "raw_request_npz_sha256_rechecked": 2160,
+  "source": "./results/E12/tradeoff.csv",
+  "source_sha256": "c5d0eb77ed0bf17be82a1c37663d16e01f4f3a88608178774bf83d96353e2a36",
+  "figure": "fig_tradeoff.pdf",
+  "figure_sha256": "c98c140bd189d6d3d28814434791478f9c5424b976071a8e7fe16adca8011c35",
+  "plotter_sha256": "ed445d35ef7b474b4ed814b7a9d8c685bb1fa0e3562c619261dbe084df9c0013",
+  "style_sha256": "2b82e5064c7d646245f08c300b6bad2dd5cc081af2d961a1c79f3bd83559613f"
+}

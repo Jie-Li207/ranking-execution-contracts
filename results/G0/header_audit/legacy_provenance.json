@@ -1,0 +1,45 @@
+{
+  "r3_commit": "7b0c1f6348c6277c304cab671d3280970b734e39",
+  "generating_sources": {
+    "r3/service/instrument.py": {
+      "git_sha256": "67b92e04db70752681510263bc2048b8f6ec7316d9871f28e5ec0e4b7f74df01",
+      "working_sha256": "67b92e04db70752681510263bc2048b8f6ec7316d9871f28e5ec0e4b7f74df01"
+    },
+    "r3/compact/instrument.py": {
+      "git_sha256": "fea207827e53a681ff6a185fa66fd7a6d2d9a70a0433aaa41e8fa6017f748b7c",
+      "working_sha256": "fea207827e53a681ff6a185fa66fd7a6d2d9a70a0433aaa41e8fa6017f748b7c"
+    },
+    "r3/e15/instrument.py": {
+      "git_sha256": "91191d3a64e29b0dfad06e1e71434c6061030ddab106c8b31aa92b2a81075581",
+      "working_sha256": "91191d3a64e29b0dfad06e1e71434c6061030ddab106c8b31aa92b2a81075581"
+    },
+    "outputs/native/instrument.py": {
+      "git_sha256": "ceb8f5e5ea45ecbfb33fe40af4a015323876605f2823a003fd3c5a7499ba21df",
+      "working_sha256": "ceb8f5e5ea45ecbfb33fe40af4a015323876605f2823a003fd3c5a7499ba21df"
+    },
+    "outputs/native/guards.hpp": {
+      "git_sha256": "b4dab96ae3b8ee52abb68fddcea8e3fe60a9384bbf510720971537c49136d221",
+      "working_sha256": "b4dab96ae3b8ee52abb68fddcea8e3fe60a9384bbf510720971537c49136d221"
+    },
+    "outputs/native/metric.hpp": {
+      "git_sha256": "84fd91fa2932a7e40130fc0395038ff0b38ecc056a199b8cd15fce68dc84e418",
+      "working_sha256": "84fd91fa2932a7e40130fc0395038ff0b38ecc056a199b8cd15fce68dc84e418"
+    },
+    "outputs/native/native_common.hpp": {
+      "git_sha256": "a5f3c6d5091c8d721f3ae60145a123b2acd90360b9ca2bdf19dc0e7e81378f93",
+      "working_sha256": "a5f3c6d5091c8d721f3ae60145a123b2acd90360b9ca2bdf19dc0e7e81378f93"
+    },
+    "work/prepare_observer.py": {
+      "git_sha256": "1ea9867dbdf475aae4428da4f2c6c47450ccf8032e8ce8109151b000ca3fdd05",
+      "working_sha256": "1ea9867dbdf475aae4428da4f2c6c47450ccf8032e8ce8109151b000ca3fdd05"
+    }
+  },
+  "historical_receipts": {
+    "E10/runs/1000000/provenance.json": "6a03df73f716f4f4e9d1733e4ba4ec1773f91107670dd030b5b57855509fa550",
+    "E11/provenance.json": "20a4cadf5b7b462e52c06fc878b9713f5cf1bdbd00e4095c2b288900489ff966",
+    "E15/provenance.json": "1ace5339e9a5eb7ead3f7909bbe6f39a64619c6141e99298a9a66b2fdcdfb4ed"
+  },
+  "r3_service_lf": "f89dab189c9a63477fbf44135a774eaca3839ab88f511e5186e210e9f6d215a0",
+  "prior_audit_crlf": "a031e4f0f78ff14b9c2294208a51f063aecef28f29fb153f7d14e0189c1266fd",
+  "verified_header_comparisons": 49
+}

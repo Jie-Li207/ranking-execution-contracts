@@ -1,0 +1,2 @@
+base_n,k,ef,e0,fresh_e0,changed_list,added_id,cached_prune,fresh_prune,full_tau,floor_half,new_distance,cached_top1,fresh_top1,B0,B1,B2_literal,B2R
+4096,10,128,0,0,1,4096,0,0,0.8753200173377991,0.875,0.8751500248908997,0,4096,near_tail,near_tail,admit,near_tail

@@ -1,0 +1,9 @@
+{
+  "condition": "delete_1pct",
+  "pool": "confirm",
+  "binding": "2ac15fd27e7122888361c7eb374a5e58741981e43081e17c4134c7564d0bbd38",
+  "files": {
+    "delete_1pct.oracle": "1ddba0338a90308b578afdf2d56f8a490b7f1cc28475c2990f90e6d19ac88928",
+    "delete_1pct.events": "af51a7abae9df7b900408bd29bdc241f8e725959434a5d90faac1d202798b68e"
+  }
+}

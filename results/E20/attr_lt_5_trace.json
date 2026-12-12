@@ -1,0 +1,9 @@
+{
+  "condition": "attr_lt_5",
+  "pool": "confirm",
+  "binding": "2ac15fd27e7122888361c7eb374a5e58741981e43081e17c4134c7564d0bbd38",
+  "files": {
+    "attr_lt_5.oracle": "c5737f21b6cea8b0d81057a9effd90fec99ac4052f3bdff6eccfbc9a30c7870d",
+    "attr_lt_5.events": "8a4eb374e002ee065f4fbeac0a678454cee3601dc61433ba003eab39fbbd4e4c"
+  }
+}

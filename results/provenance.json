@@ -1,0 +1,49 @@
+{
+  "git_commit": "af442ba6bb5fbd8fcc41faebc05ef997378ce535",
+  "report_command": "'runtime/python312/venv/Scripts/python.exe' './reporting/report.py'",
+  "inputs": {
+    "results/E16/distributions.csv": "5863d6613b9ed98d21b91475dc18d9a471b5d8ef233405dc1c0b0f9a0d4c990c",
+    "results/E16/h8.csv": "c26f043e7186c81d17ea524668ff1a3f18eabcd6a92bdc5a3f8396cb599d68ba",
+    "results/E16/paired.csv": "4f6ca59242d98aad92267ff81058d98396eb6787805ea7a2ae2010c27c6da8a3",
+    "results/E16/schedules.csv": "b5b0cf93da4e76554caf5c52b204f895b1291a52a8dcbad37d282745857dc0c6",
+    "results/E16/state_breakdown.csv": "6178e0931dbf91af3b2ef4bb131eca1fa3dc3eed4e3d2eead5caba75a8678e9d",
+    "results/E18/ablation.csv": "e62cf76df07045b179f112cdc2f1f1dbe1fb2b243693818f7c90889dc51d2e2b",
+    "results/E18/distributions.csv": "c550ca80dbe2e2588d449b355aee7ccbac236e6fc0be8fd6b902328e2a3d0232",
+    "results/E18/paired.csv": "0723873a060f5d57fec98652cf3f22e54816140ced703e5cb7a543c90f2a172a",
+    "results/E18/schedules.csv": "e6433919a723e734b3cac96105970011a09de5e005eae189f3eb35af0fb2b252",
+    "results/E18/state_breakdown.csv": "00a22ec824fcf1941031e5ba0edbb5fd1da31595a67774099eb19dec86896783",
+    "results/E17/distributions.csv": "2e6d08303403e46cab9a6190ece506f3ac0329997a081597d0c82bd5488fd58d",
+    "results/E17/paired.csv": "725a8c8464517e1b7ccd76db612872ddce34ecb46722a50320743999ae12a74e",
+    "results/E17/schedules.csv": "595acd21abf72374069549965d9a2d6ceea940b817fc3afb07d3f95514791d67",
+    "results/E17/state_breakdown.csv": "e42409be01bbc5def381161f5493e5d8cc6eb7f92622048e144ef6259daaddad",
+    "results/E19/distributions.csv": "bdd175c8decab466eb3fa5f8a2b9d2dc7c9c22d90e0368e035cba175cdd37616",
+    "results/E19/paired.csv": "45351814bb8c61a52ad1da9eb9f417571e210051911b8bd003ca833e5e08c112",
+    "results/E19/schedules.csv": "7b8249508b50ed0d603a2a4c7b252af5b495be3c8b70e5ebd56d9202b188a504",
+    "results/E19/state_breakdown.csv": "4670d388c0b27e96b1d8dbdb7d334f536a80a82ffa32754cdfd809e5f3474f45",
+    "results/G0/anchor/anchor_comparison.csv": "986384725fa07fef05079ab728048f4a803194e46b6b77696c9f37a5cbd685b6",
+    "results/G0/parity/parity.csv": "65cdeb1b2915dcc2f592273dc67a8dc53e292d3105a2b7337c91be39e9540006",
+    "results/G0/header_audit/checker_runs.json": "4e01e96e136fe77578b153759baaa5c30c2493e32edd129825439c1f2cafcd84",
+    "results/G0/header_audit/deployed_guards/checker_runs.json": "daf355ae870da7eb7f456e94615c9e000c62d642704ac9c9ef538e74d854ec97",
+    "results/E20/replay.csv": "4548a5136335ce38c165b784dfe7e7a3a764e66f299f7d9b5980284fa81cd444"
+  },
+  "r3_reference_sha256": {
+    "references/r3_results_ref/E10/paired.csv": "132c5dc8b314ec6a14df2bca2293a99ad05da0e37f05ccc122fb3c819d864aff",
+    "references/r3_results_ref/E13/paired.csv": "30052566b6292d4bc834cba51de03c34c5b42df4456d81884eff54f185d33369"
+  },
+  "text_and_tables": {
+    "REPORT.md": "a45f62886b0515192b47e0dcf2c7fa12c69af3377d55bc39503a49febbe609fd",
+    "results/hypotheses.csv": "b32a4cf75e8fcd919fcb7ed0b2414e2d5b85c3298c0c78477396e01cfd21df91",
+    "results/r3_comparison.csv": "2f9c883d016b6575dd84fb9c9dec38479a09348c320bd3871c71496949095689",
+    "results/memory_comparison.csv": "b79e4202b0b2ab949e263706811dee359d2455d03988436cf435cd25e54ade54",
+    "paper_fill/tab_r4_record_cost.tex": "a79eb32c8c3239b552dab7b60952dc372eddb6060ab25e2f8dfa2149f1968e91",
+    "paper_fill/tab_r4_service.tex": "ca5b3e1d0d90de48bce4343745739255d51d0e4e8111238c30a294e29aad613e",
+    "paper_fill/tab_r4_state.tex": "0423708665f6ae2d9458378406092b5a06c5494cc6ab2989e4df407402e66a2d",
+    "paper_fill/text_snippets.md": "7ad8a68384d1df4fb7728639550aa4d063a880a164154e1b671a07e70b1a5673"
+  },
+  "scripts": {
+    "report.py": "af3b7043710417fdf92181f067b87cbe6f85c9c326cbc3ceab90c874d6640e48",
+    "hypotheses.py": "544df18a6321b0f5d20c039c886ff04388729ecc1d0e0d0e9ee68f29a1e85f29",
+    "round_comparison.py": "ff07b698df1364c379a55e62b3f5579abc0cd61853d2edc22a963d494738ba3c"
+  },
+  "partial_reason": null
+}

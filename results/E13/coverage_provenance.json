@@ -1,0 +1,66 @@
+{
+  "commit": "7b367a3303851fae6468d0b6ca1677f14c5e1915",
+  "selected_variant": "B2R",
+  "inputs_and_binaries": {
+    "work/large/index/t2i_10000000_20261030.index": "1ab3a9530c14d89c1f084675c1f6f4d7cd01749c238afb59f4cd1e055572c139",
+    "work/large/input/t2i_10016384.fbin": "356cab138b4d988cd9146655df45e1b1c09628cd28eb175dc6f4138fdfd68ae9",
+    "work/large/input/attr_10016384.raw": "8f6ca3d57604c3b797a9730c91a881fe50857e878444e5a8a7050d1a4a95e39c",
+    "work/large/input/del10000000.raw": "8e1628379b8b4bf128f425be39a13719ffb5a9f640af6c1f88193fd9bc449e05",
+    "prior/work/data/confirm.raw": "6a8097a8ef56ad75645f791e9b6b6ecc5b2966f73b346e2a790feea7cd1236e1",
+    "prior/work/data/confirm_ids.txt": "5c4894ac161b911848ff41446177a1b3bf62e90570e4f71fae349926809b5446",
+    "./work/r3_build/e13/coverage_oracle": "c08143068c6601a252f1840260e28a17ef633c4da0dfc2f66b53eb0bdc7a033f",
+    "./work/r3_build/e13/coverage_observer": "8a993616536ac3f787a2af93b0df1a8cbc84b0499a4ba19b69c5fd67d2ac00fe",
+    "./results/E13/build/snapshot.json": "eb2f5a2773488edcb30e081bfd15a5bcdefe9cfca9d183d707f8227ef02f8f21",
+    "./work/r3_exact/confirm_10000000.npz": "f45e5e2e0c876b777a7db264f08e818a9249aab0b23362cc5549991362dfd6f2",
+    "./results/E13/build/ground_truth.json": "6d038ccef2c22320188c0a88997f88d61ffa8a071d18ec6119a182253b754da9"
+  },
+  "cpu_mask": "2",
+  "exact_ground_truth": "./work/r3_exact/confirm_10000000.npz",
+  "cases": [
+    [
+      "append",
+      16
+    ],
+    [
+      "append",
+      256
+    ],
+    [
+      "append",
+      1024
+    ],
+    [
+      "append",
+      4096
+    ],
+    [
+      "append",
+      16384
+    ],
+    [
+      "soft_delete_permille",
+      1
+    ],
+    [
+      "soft_delete_permille",
+      10
+    ],
+    [
+      "filter_append1024_pct",
+      50
+    ],
+    [
+      "filter_append1024_pct",
+      20
+    ]
+  ],
+  "schedules": 20,
+  "confirmation_queries": 2048,
+  "source_hashes": {
+    "./r3/e13/coverage.py": "ef2e3aae6221455b110f4d2e1672244c6a9df8dcbf42b4a2b38500c3b5fc88e9",
+    "./r3/e13/build.sh": "45dde15952868f6984b15424de0fe8e9aea0d7a3d7ae64efb60dedb66a30e2d0",
+    "./r3/compact/coverage.cpp": "800287f6fa33d90fa0195f81eefa1be855a2fac0c0906aec277113f54fb0547d",
+    "./r3/compact/validation.hpp": "171473a7c650bb32efd2a62ec8f49ccdbf9f35697fe1204d39c695451fab3bb3",
+    "./r3/compact/compact.hpp": "e7a9f05bfaccf56fa2d6f1789b93a1c43bf885d11001532026b2e5097cda5139"
+  }
+}

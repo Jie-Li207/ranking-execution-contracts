@@ -1,0 +1,36 @@
+{
+  "git_head_at_receipt": "daab9208fbdd7f7caa18e83ebfedff6ae831b1f3",
+  "compiler": "g++-11 (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0",
+  "python": "3.10.12",
+  "pybind11": "2.13.6",
+  "platform": "Linux 6.18.58.1-microsoft-standard-WSL2",
+  "flags": "-std=c++17 -O3 -march=native -pthread -fvisibility=hidden -fPIC -shared",
+  "command": "bash flat/build.sh \"$UPSTREAM\" \"$PRIVATE_FLAT_BUILD\" \"$PYTHON\"",
+  "source_sha256": {
+    "build.sh": "33273f9dc62f092d6df06706582743a97cb3ac0c067656e71a488905bcbd3b77",
+    "instrument.py": "7ab4c95d2a77b40d54aa0fd96883ade05f2a150ece0fbcd1e7ba03be971ae0fe",
+    "flat_module.cpp": "bb52a52f099e487d2516ea76db585e21c2e7561dd846847cccf730ae0f4a37cd",
+    "versions.hpp": "5d166b0ef8f6eb513e5e6c707fe20f84fd329614403d2e3e887c23a854a0cf47"
+  },
+  "upstream_sha256": {
+    "bruteforce.h": "da1f179e99d8e5a4c39b5db0c681bccf3c63e797aaa4982620519f8e001cb2c6",
+    "hnswalg.h": "0fb2c1b1d3aae1ea959b536f96844f3f3ae6a2f32ce063f2c31f93d84a7e5c32",
+    "hnswlib.h": "54403db81f55fd28246114c5c9f683e663a2a55ad64903b56578c73e6db5ad2c",
+    "space_ip.h": "6a89b5275527fe3592a9b02ea4fc50293fdc68cbd9f7c1ec13683581e1ebbaf7",
+    "space_l2.h": "c599d024657896412250b4fde1a95e39f8bc55cccd263f36c8948fa35779edf1",
+    "stop_condition.h": "930da73eead77dff0c8c9f3281c5d12250051c90ef98fcfbab8f5f307bdae8d9",
+    "visited_list_pool.h": "8e5bab8d12b5ef26e3b603b656b8a1acba6738498d1d98f44c9fdb1cb0e25110"
+  },
+  "generated_sha256": {
+    "bruteforce.h": "da1f179e99d8e5a4c39b5db0c681bccf3c63e797aaa4982620519f8e001cb2c6",
+    "hnswalg.h": "60b63fdcd5b0c1838b229a681df3d6f122c9ef2988371deed78668daffd2c74a",
+    "hnswlib.h": "54403db81f55fd28246114c5c9f683e663a2a55ad64903b56578c73e6db5ad2c",
+    "space_ip.h": "6a89b5275527fe3592a9b02ea4fc50293fdc68cbd9f7c1ec13683581e1ebbaf7",
+    "space_l2.h": "c599d024657896412250b4fde1a95e39f8bc55cccd263f36c8948fa35779edf1",
+    "stop_condition.h": "930da73eead77dff0c8c9f3281c5d12250051c90ef98fcfbab8f5f307bdae8d9",
+    "visited_list_pool.h": "8e5bab8d12b5ef26e3b603b656b8a1acba6738498d1d98f44c9fdb1cb0e25110"
+  },
+  "binary_sha256": {
+    "tkde_flat.cpython-310-x86_64-linux-gnu.so": "925be1558879fc9eb4e934ba84c8c12479836a44b5d1b225e51bff29604c3fed"
+  }
+}

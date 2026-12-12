@@ -1,0 +1,15 @@
+{
+  "snapshot_sha256": "a7a5a1f32040e867455c966c8d5afdf4b4b5276c7a9602e916fd6093439d1d7d",
+  "bytes": 3794131480,
+  "serialized_rows": 4000000,
+  "capacity": 10016384,
+  "stride": 940,
+  "label_offset": 932,
+  "data_offset": 132,
+  "maxlevel": 5,
+  "entrypoint_internal_id": 1670794,
+  "label_identity_count": 4000000,
+  "upper_level_bytes": 34131384,
+  "state_sha256": "03f7ab4cfb73afe5c99bbc2aa9de42f76f3bfdca9b7e6959f29c59c81bbc99c3",
+  "identity_sha256": "6b3ec8a4e8205091608e8e9e65dad153fa4b71c78c6069cbe39bb1bf35b5fe65"
+}

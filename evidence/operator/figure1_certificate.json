@@ -1,0 +1,55 @@
+{
+  "selection_policy": "first SHA256(query id) among development B5 exact strict-exclusion cases with gold=root1; explanatory conditional case, not prevalence estimate",
+  "eligible_n": 383,
+  "query_id": "1908",
+  "query": {
+    "id": 1908,
+    "answer_id": 44056,
+    "imgPath": "mention_916.jpg",
+    "mentions": "Wisconsin",
+    "sentence": "Map of USA with Wisconsin highlighted."
+  },
+  "gold_name": "Wisconsin",
+  "gold_qid": "Q1537",
+  "gold_root_score": 0.8910226225852966,
+  "optimal_value": 4.8031924068927765,
+  "greedy_value": 4.7709139585494995,
+  "forced_first_value": 4.7709139585494995,
+  "optimal_set": [
+    {
+      "entity": "Monroe County",
+      "qid": "Q932966",
+      "description": "county in Wisconsin, United States",
+      "parent": "query",
+      "incoming_weight": 0.8613636791706085
+    },
+    {
+      "entity": "Monroe County",
+      "qid": "Q195658",
+      "description": "county in Michigan, United States",
+      "parent": "Q932966",
+      "incoming_weight": 0.9899863600730896
+    },
+    {
+      "entity": "Monroe County",
+      "qid": "Q485984",
+      "description": "county in Iowa, United States",
+      "parent": "Q932966",
+      "incoming_weight": 0.9853558540344238
+    },
+    {
+      "entity": "Pierce County",
+      "qid": "Q501575",
+      "description": "county in Wisconsin, United States",
+      "parent": "Q932966",
+      "incoming_weight": 0.9835947453975677
+    },
+    {
+      "entity": "Monroe County",
+      "qid": "Q488522",
+      "description": "county in Illinois, United States",
+      "parent": "Q932966",
+      "incoming_weight": 0.9828917682170868
+    }
+  ]
+}

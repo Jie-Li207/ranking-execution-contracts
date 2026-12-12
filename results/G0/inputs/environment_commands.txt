@@ -1,0 +1,13 @@
+wsl -d Ubuntu-22.04 -- runtime/tkde-service-py/bin/python -I -B ./work/r4_input_audit/guest_identity.py ./work/r4_input_audit/evidence/runtime_request.json
+wsl -d Ubuntu-22.04 -- uname -a
+wsl -d Ubuntu-22.04 -- lscpu
+wsl -d Ubuntu-22.04 -- free -h
+wsl -d Ubuntu-22.04 -- g++ --version
+wsl -d Ubuntu-22.04 -- cat /etc/os-release
+wsl -d Ubuntu-22.04 -- dpkg-query -W python3.10 g++-11 libsqlite3-0
+wsl -d Ubuntu-22.04 -- findmnt -n -o TARGET,FSTYPE,OPTIONS -T /var/tmp
+wsl -d Ubuntu-22.04 -- taskset -pc 1
+git -C r4 branch --show-current
+git -C r4 rev-parse HEAD
+git -C r4 log -1 --format=%H -- results/PREREGISTRATION.md
+git -C r4 merge-base --is-ancestor 7b0c1f6348c6277c304cab671d3280970b734e39 HEAD

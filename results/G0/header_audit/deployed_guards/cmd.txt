@@ -1,0 +1,3 @@
+The following invocation was executed by flat/run_gate.sh under the official WSL2 Python environment.
+git 06254d5b6a2dcf062a25507d9003e040a349f4e5
+python -I tools/audit_generated_headers.py --upstream "$HISTORY/hnswlib-0.8.0/hnswlib" --variant r4_guard_beam="$RUNTIME/native/beam/hnswlib" --regenerated r4_guard_beam="$WORK/r4_header_audit/sealed_regeneration/r2_coverage_adapter" --variant r4_guard_compact="$RUNTIME/native/compact/hnswlib" --regenerated r4_guard_compact="$WORK/r4_header_audit/sealed_regeneration/r3_service" --output results/G0/header_audit/deployed_guards

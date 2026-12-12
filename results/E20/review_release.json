@@ -1,0 +1,12 @@
+{
+  "check": "All recorded terminal discrepancies individually explained; no other divergence",
+  "paper": "main.tex IV-A: pop then test",
+  "native": "hnswlib 0.8.0 searchBaseLayerST: test before pop",
+  "result": "The terminal list is never scanned. Exact ordered outputs are verified against the independent native oracle.",
+  "evidence": {
+    "replay.csv": "4548a5136335ce38c165b784dfe7e7a3a764e66f299f7d9b5980284fa81cd444",
+    "provenance.json": "3627a5dad3efef0fc0a840146c004bceed79179400db71a0befe38310dc2c05b",
+    "query_checks.csv": "ac465080dc85db99e7363b0cef88421b6d0b00ad612cdd334cd75a1556fb6487",
+    "literal_stop_witnesses.csv": "a32c74ca90232f2cf771318fa71c72448b984522c8ba217ac07d4dad3f6a044e"
+  }
+}

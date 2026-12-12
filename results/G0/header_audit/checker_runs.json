@@ -1,0 +1,44 @@
+[
+  {
+    "variant": "r3_service",
+    "exit": 0,
+    "stdout": "hunks=10 removed=5 added=23 unmoved_removed=0 moved=4 hooks=17",
+    "stderr": ""
+  },
+  {
+    "variant": "r3_compact",
+    "exit": 0,
+    "stdout": "hunks=10 removed=5 added=23 unmoved_removed=0 moved=4 hooks=17",
+    "stderr": ""
+  },
+  {
+    "variant": "r3_e15",
+    "exit": 0,
+    "stdout": "hunks=26 removed=6 added=44 unmoved_removed=0 moved=5 hooks=37",
+    "stderr": ""
+  },
+  {
+    "variant": "r3_e13",
+    "exit": 0,
+    "stdout": "hunks=10 removed=5 added=23 unmoved_removed=0 moved=4 hooks=17",
+    "stderr": ""
+  },
+  {
+    "variant": "r2_coverage_adapter",
+    "exit": 0,
+    "stdout": "hunks=9 removed=5 added=22 unmoved_removed=0 moved=4 hooks=16",
+    "stderr": ""
+  },
+  {
+    "variant": "r2_flat_observer",
+    "exit": 0,
+    "stdout": "hunks=5 removed=0 added=11 unmoved_removed=0 moved=0 hooks=10",
+    "stderr": ""
+  },
+  {
+    "variant": "r4_flat",
+    "exit": 0,
+    "stdout": "hunks=5 removed=0 added=9 unmoved_removed=0 moved=0 hooks=9",
+    "stderr": ""
+  }
+]

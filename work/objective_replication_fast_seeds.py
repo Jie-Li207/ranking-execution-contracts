@@ -22,7 +22,7 @@ faiss.omp_set_num_threads(2)
 sp = importlib.util.spec_from_file_location('native', r / 'vendor/OpenMEL-main/maximum_spanning.py')
 native = importlib.util.module_from_spec(sp)
 sp.loader.exec_module(native)
-tag = f'{args.dataset}_{args.roots}_s{args.fast_seed}_t{args.threshold:g}_n{args.limit or 'all'}'
+tag = f'{args.dataset}_{args.roots}_s{args.fast_seed}_t{args.threshold:g}_n{args.limit or "all"}'
 out = r / 'results/objective_v2' / tag
 out.mkdir(parents=True, exist_ok=True)
 reg = {'utc': datetime.datetime.now(datetime.timezone.utc).isoformat(), 'dataset': args.dataset, 'root_mode': args.roots, 'threshold': args.threshold, 'limit': args.limit, 'stage': 'development only; fixed operator, not full OpenMEL', 'B': [1, 5, 10, 20], 'root_budget': 10, 'neighbor_budget': 10, 'primary': ['exact objective vs greedy utility', 'candidate inclusion (not a ranking from an optimal set)', 'strict utility loss when canonical first root is required', 'best/worst gold inclusion across exactly optimal sets'], 'MILP': 'depth-2 directed arborescence, root-to-root edges removed; roots and selected child edges each cost one entity; at most one parent per child', 'strict_tolerance': 1e-07, 'timeout_s': 3, 'gold_use': 'only post-hoc optimal-set tie diagnostic, never retrieval/optimization selection', 'frozen_features': 'CLIP ViT-B32 unexpanded name+description, or already fixed FAST-MEL128 seed101 adapter embeddings', 'scope': 'paper4 uses raw query image to entity-text as proxy for caption-text, explicitly NOT paper caption expansion; only aggregation channel count matches paper', 'success': 'replicate sign of objective/relevance mismatch and certify unavoidable root-top1 exclusion; negative and unresolved cases retained'}

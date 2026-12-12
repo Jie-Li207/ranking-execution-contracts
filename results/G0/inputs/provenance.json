@@ -1,0 +1,42 @@
+{
+  "completed_utc": "2026-11-30T03:39:45.160238+00:00",
+  "scope": "read-only input and toolchain preflight",
+  "repository_commit_at_runtime_audit": "3c08cc3b9c0712c0c0a3a880ed4b1e28278e508f",
+  "preregistration_commit": "cb2bc635b077453664c317f50bfa7c6d8bb4d3be",
+  "source_packet_member_sha256": {
+    "PROMPT.md": "4a6166d8a5b707b13ce9cee2423463667ecc368c624d0a6b8a28e9dfe8bfd21a",
+    "r3_code/commits.txt": "cb6997f8e9761bcf9ba6ecf48de381250624b9b68940653808770097bc31a1cb",
+    "r3_code/r3/service/instrument.py": "67b92e04db70752681510263bc2048b8f6ec7316d9871f28e5ec0e4b7f74df01",
+    "r3_results_ref/input_audit.csv": "9770b53834d042a471275240fa0681d0b2756f2b3784890c49cdc53ca964099a",
+    "r3_results_ref/E15/input_sha256.json": "ef59da10a7d8aaa63674fa6e35828a80a547727e674b8aa4e0fd50b441146356",
+    "r3_results_ref/E10/provenance.json": "db8cf376f74a91d02b833cbe7bfde1547f1570c9d41621dd5f0f44c591767608",
+    "r3_results_ref/E12/provenance.json": "2c90985874efbd7adf00e26deb8f32c427e150eb5a1ac131c5a2e9080c81e42f",
+    "r3_results_ref/E13/provenance.json": "8d1c9cc2402dc0abbc58285a6a154a589660a94ba8ef6ae5bc9ff48e80129707",
+    "r3_results_ref/E13/build_identity.json": "6b3ec8a4e8205091608e8e9e65dad153fa4b71c78c6069cbe39bb1bf35b5fe65",
+    "r3_results_ref/E13/service_input_staging.json": "d74d8a85d5187249981e37ca8093afd5481cb1c81d15e1c26250276239f176a2",
+    "r3_results_ref/E13/coverage_provenance.json": "7945c3b35f05a8bf6329a26bda4c2c98ef04574a691e7a8040b6eafd6854983c",
+    "r3_results_ref/E13/input_preparation.json": "c49fc93fc7387b771105a2acff4363746b89a5804dbe864f41dc4e29f9b833f6"
+  },
+  "archived_R3_release_sha_manifest_sha256": "3099a5c75d0cae82e409450404950050e4ad716c34f1f5dd4a3873f8e94a0574",
+  "primary_sealed_file_comparisons": 36,
+  "additional_sealed_file_comparisons": 17,
+  "incorrect_hashes": 0,
+  "headers_and_native_modules": "input_hashes.csv",
+  "native_import_paths": "runtime.json",
+  "experiment_capacity": null,
+  "touch_eligibility": null,
+  "hashes": {
+    "cmd.txt": "fb02549586a3a0b448d2a23f470c301ace2d45c50be7966d6de36e72768faf0b",
+    "code/audit_inputs.py": "7a36bcdaa4fc3c449f04c5c0b8fb0babdb222c0139dde8296d92284a869c8e22",
+    "code/environment.py": "b34f665a27b5c214911d520e74f7d4f3b8c0ba996d3fbcc36531f3a903f35fea",
+    "code/guest_identity.py": "8b02afb08dcc3b1658474625d687afff31cced05dd15d81acd019dc2e1430c2c",
+    "code/publish.py": "887c5983bb2498ab6444f60b67ee6fb6c09a69a99cfaeaba071b56616383707f",
+    "environment_commands.txt": "4b5f17b4d765adc19957bbf8d6a4dc8a052fdf9ad6e4a19a2b0e454641677aae",
+    "input_hashes.csv": "03679da91144292c90c176537224772280dd9161d6519f898ad5468883753654",
+    "input_status.json": "dbd04c779b7958341c0e49d53467f252ffb0da035258e423ae29bc50a540b611",
+    "partitions_and_auxiliary_hashes.json": "a76169f2e2d6f7b452ceccf0eb5e5f035eb0f2d5b51f3ea55215feeb0141def8",
+    "README.md": "75d1f34f5794115646df1e7fa2c35b0d6932c86d03f4836800e774479ef144d2",
+    "runtime.json": "dfabb2577b9774d46c174a4858b25c25e33b43f96fe51e5fd2011877e91df760",
+    "runtime_request.json": "33a2dfa5dff1a2e542185f91bb98bc6a2d652337837c7e3cfe88f8538544202b"
+  }
+}

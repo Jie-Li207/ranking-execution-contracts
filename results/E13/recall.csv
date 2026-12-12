@@ -1,0 +1,2 @@
+scale,seed,queries,k,ef,total_overlap,total_labels,recall_at_10
+10000000,20261030,2048,10,128,17661,20480,0.862353515625

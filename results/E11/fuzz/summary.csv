@@ -1,0 +1,4 @@
+policy,epochs,query_predicate_checks,admissions,false_admissions,implication_violations
+B0,256,196608,164888,0,0
+B1,256,196608,185245,0,0
+B2R,256,196608,185238,0,0

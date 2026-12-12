@@ -1,0 +1,7 @@
+87c7a901a69d90ce621fd1eecd135254df0063e2b9e8ea18a60b6a801e4dce31  ./work/r3_build/compact/fuzz_observer
+7eee4321f91f4fc7bde6f8e60aa8380b18e8066c6651f77fcb6ee19851c9fce8  ./work/r3_build/compact/fuzz_oracle
+b4b925cb1d0cb237d8e1dcf94cb30e454c8ff7ef9e9647dfb2b578213695c432  ./work/r3_build/compact/fuzz.oracle
+bc935b26b225be49cf5201f444f679584e55e0c434b27d77a2e0b2aea63d7c65  ./prior/work/data/100000_20261030.index
+2a58b67ac7e2693aad766303f00f9b42dfeb9c5cf64f696e4ee8b3a277e04c04  ./prior/work/data/dev.raw
+d72f84280e9e0715ee666dbfd6fcc8cd2affd221b97960918622cc7dd48be584  ./prior/work/data/base104096.fbin
+5f93f857360cb93c170edfdffbe86330d26ec96e625914ce3a26516d3731f7a5  ./prior/work/data/attr.raw

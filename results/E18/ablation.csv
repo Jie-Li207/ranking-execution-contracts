@@ -1,0 +1,13 @@
+append_per_txn,budget_mib,contrast,reference_policy,reference_capacity,target_policy,target_capacity,status,schedules,speedup,ci_lo,ci_hi,hit_delta_pp
+64,64,touch off at default,compact,default,compactNT,default,verified,20,1.0365164817370076,1.0136927397385818,1.0759604834471097,6.0546875
+64,64,touch off at sized,compact,sized,compactNT,sized,verified,20,1.085639673281159,1.0396209944027128,1.1024985835064292,6.0546875
+64,64,size at touch on,compact,default,compact,sized,verified,20,0.9765068768547276,0.9441653755376367,1.0009306203079182,0.0
+64,64,size at touch off,compactNT,default,compactNT,sized,verified,20,1.0090835563581912,0.9767885356797638,1.0298062031765598,0.0
+64,64,both changes,compact,default,compactNT,sized,verified,20,1.049774207946247,1.0306052721605992,1.0898603898286843,6.0546875
+64,64,both changes vs sparse Flat,flatSo,sized,compactNT,sized,verified,20,0.9908332816099765,0.970950107260415,1.0232950712840467,4.18701171875
+256,64,touch off at default,compact,default,compactNT,default,verified,20,1.0350904376014332,1.012241890507445,1.0634152169964382,4.3701171875
+256,64,touch off at sized,compact,sized,compactNT,sized,verified,20,1.0419304017581508,1.0167830852857676,1.054554609287376,5.224609375
+256,64,size at touch on,compact,default,compact,sized,verified,20,1.0219972030566642,0.9836028202269669,1.045654814317916,2.978515625
+256,64,size at touch off,compactNT,default,compactNT,sized,verified,20,1.0260860862949959,0.9856140104502604,1.0380348343664139,3.79638671875
+256,64,both changes,compact,default,compactNT,sized,verified,20,1.0550513136940145,1.013256447686179,1.0807762092802782,8.09326171875
+256,64,both changes vs sparse Flat,flatSo,sized,compactNT,sized,verified,20,1.0526861738723288,1.0078850441117733,1.0764937268011638,13.427734375

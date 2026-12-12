@@ -1,0 +1,13 @@
+{
+  "native": {
+    "runtime/tkde-service-py/lib/python3.10/site-packages/hnswlib.cpython-310-x86_64-linux-gnu.so": "2e3b61d8c98f445fa05f692597b667641a42daf64b6dcd11a5733832d6e1fc1b",
+    "prior/work/service_env/work/native_observer/hnsw_observer.cpython-310-x86_64-linux-gnu.so": "1fde9e30a23df9216bf3d0d7d081fff46e22edba0b95a5a51bb913d6a4582591",
+    "prior/work/semantics/beam/tkde_snapshot.cpython-310-x86_64-linux-gnu.so": "d59eced41db2b3dfbfb8c2ee7f280a8a8c14eeae4c0c2242cf3445e53910e969",
+    "runtime/r3-recovered-20261129/native/tkde_compact_service.cpython-310-x86_64-linux-gnu.so": "f747fdf3a24783758d7ff28be975e57d4a14e3eec36db28d08a79e1e40db5686"
+  },
+  "sqlite": {
+    "100000": "runtime/r3-recovered-20261129/scratch/records_100000_v1.sqlite",
+    "1000000": "runtime/r3-recovered-20261129/scratch/records_1000000_v1.sqlite",
+    "10000000": "runtime/r3-recovered-20261129/scratch/records_10000000_v1.sqlite"
+  }
+}

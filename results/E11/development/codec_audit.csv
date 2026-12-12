@@ -1,0 +1,5 @@
+check,cases,violations
+binary16_finite_round_trips,63488,0
+float32_neighbors,190464,0
+uniform_finite_float32,996135,0
+infinity_sentinels,2,0

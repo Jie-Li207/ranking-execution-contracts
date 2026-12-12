@@ -1,0 +1,130 @@
+{
+  "official_query_rows": 100000,
+  "dimension": 200,
+  "development_rows": 256,
+  "confirmation_rows": 2048,
+  "service_rows": 4096,
+  "development_and_confirmation_ids_and_vector_bytes": "matched independent SHA-256 ordering and original fbin",
+  "service_order": "matched independently generated vector-deduplicated order in all five R3 service run manifests",
+  "supplementary_files": [
+    {
+      "path": "./results/E10/runs/1000000/query_ids.npy",
+      "bytes": 32896,
+      "expected_sha256": "96fc9f87cfb61e8d8731f2691304e19d6e9ddccfcbbcdc3e092857ba75fd1ec1",
+      "measured_sha256": "96fc9f87cfb61e8d8731f2691304e19d6e9ddccfcbbcdc3e092857ba75fd1ec1",
+      "source": "Original R3 release SHA256SUMS.txt#results/E10/runs/1000000/query_ids.npy"
+    },
+    {
+      "path": "./results/E12/runs/100000/query_ids.npy",
+      "bytes": 32896,
+      "expected_sha256": "96fc9f87cfb61e8d8731f2691304e19d6e9ddccfcbbcdc3e092857ba75fd1ec1",
+      "measured_sha256": "96fc9f87cfb61e8d8731f2691304e19d6e9ddccfcbbcdc3e092857ba75fd1ec1",
+      "source": "Original R3 release SHA256SUMS.txt#results/E12/runs/100000/query_ids.npy"
+    },
+    {
+      "path": "./results/E12/runs/1000000/query_ids.npy",
+      "bytes": 32896,
+      "expected_sha256": "96fc9f87cfb61e8d8731f2691304e19d6e9ddccfcbbcdc3e092857ba75fd1ec1",
+      "measured_sha256": "96fc9f87cfb61e8d8731f2691304e19d6e9ddccfcbbcdc3e092857ba75fd1ec1",
+      "source": "Original R3 release SHA256SUMS.txt#results/E12/runs/1000000/query_ids.npy"
+    },
+    {
+      "path": "./results/E13/service_runs/10000000/query_ids.npy",
+      "bytes": 32896,
+      "expected_sha256": "96fc9f87cfb61e8d8731f2691304e19d6e9ddccfcbbcdc3e092857ba75fd1ec1",
+      "measured_sha256": "96fc9f87cfb61e8d8731f2691304e19d6e9ddccfcbbcdc3e092857ba75fd1ec1",
+      "source": "Original R3 release SHA256SUMS.txt#results/E13/service_runs/10000000/query_ids.npy"
+    },
+    {
+      "path": "./results/E14/runs/1000000/query_ids.npy",
+      "bytes": 32896,
+      "expected_sha256": "96fc9f87cfb61e8d8731f2691304e19d6e9ddccfcbbcdc3e092857ba75fd1ec1",
+      "measured_sha256": "96fc9f87cfb61e8d8731f2691304e19d6e9ddccfcbbcdc3e092857ba75fd1ec1",
+      "source": "Original R3 release SHA256SUMS.txt#results/E14/runs/1000000/query_ids.npy"
+    },
+    {
+      "path": "./results/service_references/index.csv",
+      "bytes": 2511,
+      "expected_sha256": "e4c450d6dd0867a99f4113121ff249e5b477c2ca806a54cabd36324c9e36f02a",
+      "measured_sha256": "e4c450d6dd0867a99f4113121ff249e5b477c2ca806a54cabd36324c9e36f02a",
+      "source": "Original R3 release SHA256SUMS.txt#results/service_references/index.csv"
+    },
+    {
+      "path": "./work/r3_service_oracles/native_641542c18786e8e652d9715da3bffc5c57cb14ce774649eadbc5cfa450fcbb43.npz",
+      "bytes": 4437382,
+      "expected_sha256": "00d2c95d5e69edf36190a8e93792941cbf04d5a91dd16576d1393b0c25764bbc",
+      "measured_sha256": "00d2c95d5e69edf36190a8e93792941cbf04d5a91dd16576d1393b0c25764bbc",
+      "source": "Original R3 results/service_references/index.csv"
+    },
+    {
+      "path": "./work/r3_service_oracles/native_0e9b87c756c9c4cbf0e3280875ca41a27f37d813d49463891be1928de3c76d35.npz",
+      "bytes": 4452447,
+      "expected_sha256": "720cfbfe94c73d17e810bb638a70fa02c842b679cf137b2277ef459dccdf69cf",
+      "measured_sha256": "720cfbfe94c73d17e810bb638a70fa02c842b679cf137b2277ef459dccdf69cf",
+      "source": "Original R3 results/service_references/index.csv"
+    },
+    {
+      "path": "./work/r3_service_oracles/native_5f7841686cf1bba4c58dd77a398fe874436daa09393437f623be7a5f7666bf41.npz",
+      "bytes": 4501604,
+      "expected_sha256": "fc0e4429af3562bb6a1b3cd76ec3f16f232cc9a90caf149955b7fe90889f604d",
+      "measured_sha256": "fc0e4429af3562bb6a1b3cd76ec3f16f232cc9a90caf149955b7fe90889f604d",
+      "source": "Original R3 results/service_references/index.csv"
+    },
+    {
+      "path": "./work/r3_service_oracles/native_2117fe8a45b48683f84c48c5b1480734335240d109ed03aa74aa68d50baa381b.npz",
+      "bytes": 4091671,
+      "expected_sha256": "26c222aeea75d125ecd46b6e60c7bb0fb73215897afd9dad4eb386b5ee7d0e78",
+      "measured_sha256": "26c222aeea75d125ecd46b6e60c7bb0fb73215897afd9dad4eb386b5ee7d0e78",
+      "source": "Original R3 results/service_references/index.csv"
+    },
+    {
+      "path": "./work/r3_service_oracles/native_8f68f43aea3a6e70652513cc9221f2ad50e4443dcbd3ae4f9b7b571f77235104.npz",
+      "bytes": 4107850,
+      "expected_sha256": "bf5bb84f5adac5725320b5fde3348374e6657055e56ecdda4e000ce59aeabe45",
+      "measured_sha256": "bf5bb84f5adac5725320b5fde3348374e6657055e56ecdda4e000ce59aeabe45",
+      "source": "Original R3 results/service_references/index.csv"
+    },
+    {
+      "path": "./work/r3_service_oracles/native_24987ef4787603c3ccb4eced9e97f83ef9bf88a31d7ff298762ac550f7856f56.npz",
+      "bytes": 4154364,
+      "expected_sha256": "f362f261f3fa7a41ed51a9674535ef1434595519a36175796bd443acaff01c44",
+      "measured_sha256": "f362f261f3fa7a41ed51a9674535ef1434595519a36175796bd443acaff01c44",
+      "source": "Original R3 results/service_references/index.csv"
+    },
+    {
+      "path": "./work/r3_service_oracles/native_632b37e8d6a3a7d06e125cd7ad91be1bdf16b22fa536b5bc90439ea609ddba47.npz",
+      "bytes": 4786434,
+      "expected_sha256": "a3064b508854efcacd6b42bfba273d00f87c378bbcbd89723090590a9521956c",
+      "measured_sha256": "a3064b508854efcacd6b42bfba273d00f87c378bbcbd89723090590a9521956c",
+      "source": "Original R3 results/service_references/index.csv"
+    },
+    {
+      "path": "./work/r3_service_oracles/native_c47a5d951dfc59ba7bab4060ac3d6a7ac6fe5a6dbf90117cf8c47fc7d77ff6a6.npz",
+      "bytes": 4801427,
+      "expected_sha256": "f3c71f59b81aefa1068745c126bc30ff4381712f4b96b5918c0e163632099bc2",
+      "measured_sha256": "f3c71f59b81aefa1068745c126bc30ff4381712f4b96b5918c0e163632099bc2",
+      "source": "Original R3 results/service_references/index.csv"
+    },
+    {
+      "path": "./work/r3_service_bootstrap/wheels/numpy-1.26.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "bytes": 18240889,
+      "expected_sha256": "ffa75af20b44f8dba823498024771d5ac50620e6915abac414251bd971b4529f",
+      "measured_sha256": "ffa75af20b44f8dba823498024771d5ac50620e6915abac414251bd971b4529f",
+      "source": "Original R3 dependency bootstrap wheels/SHA256SUMS.txt"
+    },
+    {
+      "path": "./work/r3_service_bootstrap/wheels/pybind11-2.13.6-py3-none-any.whl",
+      "bytes": 243282,
+      "expected_sha256": "237c41e29157b962835d356b370ededd57594a26d5894a795960f0047cb5caf5",
+      "measured_sha256": "237c41e29157b962835d356b370ededd57594a26d5894a795960f0047cb5caf5",
+      "source": "Original R3 dependency bootstrap wheels/SHA256SUMS.txt"
+    },
+    {
+      "path": "./work/r3_service_bootstrap/wheels/hnswlib-0.8.0.tar.gz",
+      "bytes": 36206,
+      "expected_sha256": "cb6d037eedebb34a7134e7dc78966441dfd04c9cf5ee93911be911ced951c44c",
+      "measured_sha256": "cb6d037eedebb34a7134e7dc78966441dfd04c9cf5ee93911be911ced951c44c",
+      "source": "Original R3 dependency bootstrap wheels/SHA256SUMS.txt"
+    }
+  ]
+}

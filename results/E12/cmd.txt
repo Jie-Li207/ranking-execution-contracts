@@ -1,0 +1,5 @@
+runtime/tkde-service-py/bin/python ./r3/service/service.py --artifact ./ --experiment E12 --mode wsl20 --cpus 0,1,2 --compact B2R --scale 100000 --snapshot runtime/tkde-service-inputs/100000_20261030.index --gallery runtime/tkde-service-inputs/base.fbin --queries runtime/tkde-service-inputs/queries.fbin --scratch runtime/r3-recovered-20261129/scratch --oracle-dir ./work/r3_service_oracles --out ./results/E12/runs/100000 --exact-dir ./work/r3_exact
+Git 5fbecaf04c9c80631c695cfe3f726cf64071a329
+runtime/tkde-service-py/bin/python ./r3/service/service.py --artifact ./ --experiment E12 --mode wsl20 --cpus 0,1,2 --compact B2R --scale 1000000 --snapshot runtime/tkde-service-inputs/1000000_20261030.index --gallery runtime/tkde-service-inputs/base.fbin --queries runtime/tkde-service-inputs/queries.fbin --scratch runtime/r3-recovered-20261129/scratch --oracle-dir ./work/r3_service_oracles --out ./results/E12/runs/1000000 --exact-dir ./work/r3_exact
+Git ac465ef01989927d9e8dd82c8682526d87097051
+runtime/tkde-service-py/bin/python ./r3/service/summarize.py --experiment E12 --runs ./results/E12/runs/100000 ./results/E12/runs/1000000 --dest ./results/E12

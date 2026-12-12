@@ -1,0 +1,4 @@
+scale,condition,queries,events_compared,mismatches,tie_events,p4_path_mismatches,operational_mismatches,literal_terminal_pop_gaps,literal_events_expected
+100000,plain,2048,12180901,2048,70,0,0,2048,12182949
+100000,delete_1pct,2048,12270255,2048,70,0,0,2048,12272303
+100000,attr_lt_5,2048,21424504,2048,118,0,0,2048,21426552

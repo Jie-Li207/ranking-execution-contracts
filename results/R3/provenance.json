@@ -1,0 +1,109 @@
+{
+  "preflight_commit": "2aa4dd10b07f5a294b27a5c4500d658730da8778",
+  "implementation_sha256": "2f33bc04a81cad0de5de014aa5965200ba33a35843baef99e273dc044c908e4d",
+  "protocol_pack_sources": {
+    "PROMPT.md": "817b37c62dac6527b6250523e83359ff06957c0c49637a9e7e2db265ae779e0d",
+    "paper_style.py": "2b82e5064c7d646245f08c300b6bad2dd5cc081af2d961a1c79f3bd83559613f",
+    "prev_code\\results\\oracle_check.csv": "e2237da2002af395d1acfbad236dbbed015bf95002c7cfa84eb63d5c97290a5e",
+    "prev_code\\results\\yandex_download.json": "0260598507ad38905960d7746d5fc95b166f8192714ce23be8f2a6f40d1166f8",
+    "prev_code\\results\\yandex_confirmation_ids.txt": "5c4894ac161b911848ff41446177a1b3bf62e90570e4f71fae349926809b5446",
+    "prev_code\\results\\sift_confirmation_ids.txt": "7304119564a7ea6a12a93e93fae77001e409bb6660ada808f6ed63261e359b99"
+  },
+  "input_audit_sha256": "9770b53834d042a471275240fa0681d0b2756f2b3784890c49cdc53ca964099a",
+  "frozen_inputs": [
+    {
+      "artifact": "t2i original index",
+      "path": "prior/work/data/1000000_20261030.index",
+      "sha256": "7010f7fddde6cf31a631b8d7d998685c1c8ed5f01e4fee2e989e0e7a537a4147",
+      "expected": "7010f7fddde6cf31a631b8d7d998685c1c8ed5f01e4fee2e989e0e7a537a4147",
+      "match": "True"
+    },
+    {
+      "artifact": "t2i original index",
+      "path": "prior/work/data/100000_20261030.index",
+      "sha256": "bc935b26b225be49cf5201f444f679584e55e0c434b27d77a2e0b2aea63d7c65",
+      "expected": "bc935b26b225be49cf5201f444f679584e55e0c434b27d77a2e0b2aea63d7c65",
+      "match": "True"
+    },
+    {
+      "artifact": "t2i original index",
+      "path": "prior/work/data/100000_20261031.index",
+      "sha256": "f57cd83c59d29bc78272e92995f09750d663e6906560ac058c8f07157cf5376d",
+      "expected": "f57cd83c59d29bc78272e92995f09750d663e6906560ac058c8f07157cf5376d",
+      "match": "True"
+    },
+    {
+      "artifact": "t2i original index",
+      "path": "prior/work/data/100000_20261032.index",
+      "sha256": "077de510b8e159a944d361a7ee9f9dd740fe3fa9c575fba0144f0a38c5af46eb",
+      "expected": "077de510b8e159a944d361a7ee9f9dd740fe3fa9c575fba0144f0a38c5af46eb",
+      "match": "True"
+    },
+    {
+      "artifact": "sift original index",
+      "path": "prior/work/sift/100000_20261030.index",
+      "sha256": "61787a119dc6774da692c1cdf95d3ed168cc95863f9428fae633deb849b8fc7e",
+      "expected": "61787a119dc6774da692c1cdf95d3ed168cc95863f9428fae633deb849b8fc7e",
+      "match": "True"
+    },
+    {
+      "artifact": "sift original index",
+      "path": "prior/work/sift/100000_20261031.index",
+      "sha256": "63090ec432836cf7069577be7b4604c686a0a0053ea25e25a6d47a14760cd3cc",
+      "expected": "63090ec432836cf7069577be7b4604c686a0a0053ea25e25a6d47a14760cd3cc",
+      "match": "True"
+    },
+    {
+      "artifact": "sift original index",
+      "path": "prior/work/sift/100000_20261032.index",
+      "sha256": "2f27aa452cee00beed1758b3591d192c0e930056e37128ac68ff346bf68f3419",
+      "expected": "2f27aa452cee00beed1758b3591d192c0e930056e37128ac68ff346bf68f3419",
+      "match": "True"
+    },
+    {
+      "artifact": "source prefix",
+      "path": "prior/work/data/queries.fbin",
+      "sha256": "4b9aabc321ca42a674d5854d1f95347deb902c489c7b49b34e38960f60dad784",
+      "expected": "4b9aabc321ca42a674d5854d1f95347deb902c489c7b49b34e38960f60dad784",
+      "match": "True"
+    },
+    {
+      "artifact": "source prefix",
+      "path": "prior/work/data/base.fbin",
+      "sha256": "ea9d07246273aaf1ee255894ccab314e14f6a276fb53b4c697611d003fa3b67b",
+      "expected": "ea9d07246273aaf1ee255894ccab314e14f6a276fb53b4c697611d003fa3b67b",
+      "match": "True"
+    },
+    {
+      "artifact": "sift confirmation order",
+      "path": "prior/work/sift/confirm_ids.txt",
+      "sha256": "7304119564a7ea6a12a93e93fae77001e409bb6660ada808f6ed63261e359b99",
+      "expected": "7304119564a7ea6a12a93e93fae77001e409bb6660ada808f6ed63261e359b99",
+      "match": "True"
+    },
+    {
+      "artifact": "yandex confirmation order",
+      "path": "prior/work/data/confirm_ids.txt",
+      "sha256": "5c4894ac161b911848ff41446177a1b3bf62e90570e4f71fae349926809b5446",
+      "expected": "5c4894ac161b911848ff41446177a1b3bf62e90570e4f71fae349926809b5446",
+      "match": "True"
+    },
+    {
+      "artifact": "pristine hnswlib 0.8.0",
+      "path": "prior/work/hnswlib-0.8.0/hnswlib/hnswalg.h",
+      "sha256": "0fb2c1b1d3aae1ea959b536f96844f3f3ae6a2f32ce063f2c31f93d84a7e5c32",
+      "expected": "0fb2c1b1d3aae1ea959b536f96844f3f3ae6a2f32ce063f2c31f93d84a7e5c32",
+      "match": "True"
+    },
+    {
+      "artifact": "E15 extended prefix",
+      "path": "work/large/input/e15_1010000.fbin",
+      "sha256": "c067480a72555ce7a6f5eb95ee4955c932a424219324293d5fc76f3861e1913f",
+      "expected": "c067480a72555ce7a6f5eb95ee4955c932a424219324293d5fc76f3861e1913f",
+      "match": "True"
+    }
+  ],
+  "preregistration_sha256": "3b063593f48cbc46186aebd6be09d77a15a8bd1f0fb6d0fb8421a981fd65cc09",
+  "preregistration_commit": "16ac624da4b0fd62eea072dff128cf36d4f31140",
+  "amendment_sha256": "5572d6159db7ecf6118664adf5da8872aeaae7fec487a0079577af5856fe4012"
+}

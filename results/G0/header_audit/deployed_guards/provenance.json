@@ -1,0 +1,19 @@
+{
+  "commit": "06254d5b6a2dcf062a25507d9003e040a349f4e5",
+  "command": "cmd.txt",
+  "generator": "service/build_guards.py",
+  "generator_sha256": "1eb1d019e0cf24aae7f6ecf810b85bdba4fb0e2083941aa131309499db8b3f7d",
+  "checker_sha256": "f1abb49e97a8780994bfd4224f07ca5120e386b69b6a2abb38e0e336c1f34ec1",
+  "compiled_build_metadata": "../../parity/provenance.json (original_and_instrumented_headers)",
+  "legacy_regeneration": "../legacy_provenance.json",
+  "hook_review": "../hook_review.md",
+  "r4_guard_beam": "same hnswalg.h bytes as r2_coverage_adapter",
+  "r4_guard_compact": "same hnswalg.h bytes as r3_service",
+  "sha256": {
+    "checker_runs.json": "daf355ae870da7eb7f456e94615c9e000c62d642704ac9c9ef538e74d854ec97",
+    "cmd.txt": "ab5a86f7b0bde94458f0adc3bce7c194a7baf2be15ed2d5e85380cb1912d7f07",
+    "header_sha256.csv": "579c6cd1348521feb394f198b497daad9b0c1ba03b5dbf6c7377de75716945b7",
+    "r4_guard_beam.md": "12578ef3865ec8c3c42a531cad7bb82b397010eb803c5787ee6e1674ce45f40c",
+    "r4_guard_compact.md": "66f5b60ed697a2419fb9f74e01227b894652625b02382fe7d98b1d1c8cede5eb"
+  }
+}

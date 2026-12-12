@@ -1,0 +1,95 @@
+{
+  "scope": "development",
+  "inputs": {
+    "100000_20261030.index": "bc935b26b225be49cf5201f444f679584e55e0c434b27d77a2e0b2aea63d7c65",
+    "dev.raw": "2a58b67ac7e2693aad766303f00f9b42dfeb9c5cf64f696e4ee8b3a277e04c04",
+    "dev_ids.txt": "a9b5b5c15293cf8d881cd789e5b76929169d4fdb7bb926cd0e551b813cd215b0",
+    "base.fbin": "ea9d07246273aaf1ee255894ccab314e14f6a276fb53b4c697611d003fa3b67b"
+  },
+  "policies": {
+    "flat8": {
+      "queries": 256,
+      "admitted": 200,
+      "state": {
+        "state_versions_bytes": 816000
+      },
+      "resets": 0
+    },
+    "flat32g": {
+      "queries": 256,
+      "admitted": 200,
+      "state": {
+        "state_versions_bytes": 408164,
+        "state_map_bytes": 0,
+        "state_shadow_bytes": 0,
+        "state_log_bytes": 0,
+        "state_eligibility_bytes": 0,
+        "state_control_bytes": 72,
+        "state_total_bytes": 408236
+      },
+      "resets": 0
+    },
+    "flat32o": {
+      "queries": 256,
+      "admitted": 200,
+      "state": {
+        "state_versions_bytes": 408164,
+        "state_map_bytes": 0,
+        "state_shadow_bytes": 0,
+        "state_log_bytes": 0,
+        "state_eligibility_bytes": 0,
+        "state_control_bytes": 72,
+        "state_total_bytes": 408236
+      },
+      "resets": 0
+    },
+    "flatSg": {
+      "queries": 256,
+      "admitted": 200,
+      "state": {
+        "state_versions_bytes": 0,
+        "state_map_bytes": 65536,
+        "state_shadow_bytes": 0,
+        "state_log_bytes": 0,
+        "state_eligibility_bytes": 0,
+        "state_control_bytes": 72,
+        "state_total_bytes": 65608
+      },
+      "resets": 0
+    },
+    "flatSo": {
+      "queries": 256,
+      "admitted": 200,
+      "state": {
+        "state_versions_bytes": 0,
+        "state_map_bytes": 65536,
+        "state_shadow_bytes": 0,
+        "state_log_bytes": 0,
+        "state_eligibility_bytes": 0,
+        "state_control_bytes": 72,
+        "state_total_bytes": 65608
+      },
+      "resets": 0
+    },
+    "tiny_map": {
+      "queries": 256,
+      "admitted": 0,
+      "state": {
+        "state_versions_bytes": 0,
+        "state_map_bytes": 16,
+        "state_shadow_bytes": 0,
+        "state_log_bytes": 0,
+        "state_eligibility_bytes": 0,
+        "state_control_bytes": 72,
+        "state_total_bytes": 88
+      },
+      "resets": 128
+    }
+  },
+  "binaries": {
+    "hnswlib.cpython-310-x86_64-linux-gnu.so": "2e3b61d8c98f445fa05f692597b667641a42daf64b6dcd11a5733832d6e1fc1b",
+    "hnsw_observer.cpython-310-x86_64-linux-gnu.so": "1fde9e30a23df9216bf3d0d7d081fff46e22edba0b95a5a51bb913d6a4582591",
+    "tkde_flat.cpython-310-x86_64-linux-gnu.so": "925be1558879fc9eb4e934ba84c8c12479836a44b5d1b225e51bff29604c3fed"
+  },
+  "npz_sha256": "42a5eaf494dedd01d165cbe4f2acabe94b348f162fbc9d24f443d7526bf3db68"
+}

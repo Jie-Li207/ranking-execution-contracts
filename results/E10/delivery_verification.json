@@ -1,0 +1,15 @@
+{
+  "stage": "E10",
+  "checked_at": "2026-11-29T23:17:38.774678+08:00",
+  "grid_rows": 60,
+  "schedule_rows": 1200,
+  "verified": 1200,
+  "na_rows": 0,
+  "raw_request_npz_sha256_rechecked": 1200,
+  "source": "./results/E10/paired.csv",
+  "source_sha256": "132c5dc8b314ec6a14df2bca2293a99ad05da0e37f05ccc122fb3c819d864aff",
+  "figure": "fig_budget_sweep.pdf",
+  "figure_sha256": "f3bcdc1a7d10f2e79c3b319f5ba574faf5ff8cfa21f4d62a38372f8a0cdc2837",
+  "plotter_sha256": "ed445d35ef7b474b4ed814b7a9d8c685bb1fa0e3562c619261dbe084df9c0013",
+  "style_sha256": "2b82e5064c7d646245f08c300b6bad2dd5cc081af2d961a1c79f3bd83559613f"
+}

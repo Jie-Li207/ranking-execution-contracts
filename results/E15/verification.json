@@ -1,0 +1,148 @@
+{
+  "100000": {
+    "write_counts": {
+      "B": 7871,
+      "A": 143952,
+      "unchanged": 1001
+    },
+    "by_level": [
+      {
+        "level": 0,
+        "kind": "A",
+        "events": 138859
+      },
+      {
+        "level": 0,
+        "kind": "B",
+        "events": 4628
+      },
+      {
+        "level": 0,
+        "kind": "unchanged",
+        "events": 6
+      },
+      {
+        "level": 1,
+        "kind": "A",
+        "events": 4648
+      },
+      {
+        "level": 1,
+        "kind": "B",
+        "events": 3154
+      },
+      {
+        "level": 1,
+        "kind": "unchanged",
+        "events": 991
+      },
+      {
+        "level": 2,
+        "kind": "A",
+        "events": 421
+      },
+      {
+        "level": 2,
+        "kind": "B",
+        "events": 82
+      },
+      {
+        "level": 2,
+        "kind": "unchanged",
+        "events": 4
+      },
+      {
+        "level": 3,
+        "kind": "A",
+        "events": 19
+      },
+      {
+        "level": 3,
+        "kind": "B",
+        "events": 7
+      },
+      {
+        "level": 4,
+        "kind": "A",
+        "events": 5
+      }
+    ],
+    "confirmation_query_state_pairs": 6144,
+    "native_ordered_results_checked": 6144,
+    "soft_deletions": 1000,
+    "raw_traces_per_condition_for_first_query": 2
+  },
+  "1000000": {
+    "write_counts": {
+      "A": 141860,
+      "B": 8191,
+      "unchanged": 1038
+    },
+    "by_level": [
+      {
+        "level": 0,
+        "kind": "A",
+        "events": 136796
+      },
+      {
+        "level": 0,
+        "kind": "B",
+        "events": 5032
+      },
+      {
+        "level": 0,
+        "kind": "unchanged",
+        "events": 69
+      },
+      {
+        "level": 1,
+        "kind": "A",
+        "events": 4655
+      },
+      {
+        "level": 1,
+        "kind": "B",
+        "events": 2961
+      },
+      {
+        "level": 1,
+        "kind": "unchanged",
+        "events": 901
+      },
+      {
+        "level": 2,
+        "kind": "A",
+        "events": 341
+      },
+      {
+        "level": 2,
+        "kind": "B",
+        "events": 195
+      },
+      {
+        "level": 2,
+        "kind": "unchanged",
+        "events": 68
+      },
+      {
+        "level": 3,
+        "kind": "A",
+        "events": 58
+      },
+      {
+        "level": 3,
+        "kind": "B",
+        "events": 3
+      },
+      {
+        "level": 4,
+        "kind": "A",
+        "events": 10
+      }
+    ],
+    "confirmation_query_state_pairs": 6144,
+    "native_ordered_results_checked": 6144,
+    "soft_deletions": 10000,
+    "raw_traces_per_condition_for_first_query": 2
+  }
+}

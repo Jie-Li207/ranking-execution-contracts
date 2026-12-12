@@ -1,0 +1,4 @@
+condition,queries,literal_witnesses_checked,incorrect_terminal_predicates,unexpected_post_stop_events,p4_mismatches
+plain,2048,2048,0,0,0
+delete_1pct,2048,2048,0,0,0
+attr_lt_5,2048,2048,0,0,0

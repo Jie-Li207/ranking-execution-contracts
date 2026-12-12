@@ -1,0 +1,11 @@
+Runtime: WSL2 Ubuntu 22.04, runtime/tkde-service-py/bin/python, g++-11 11.4.0.
+Working directory: workspace containing the R4 worktree and private scratch.
+R3 generating source commit: 7b0c1f6348c6277c304cab671d3280970b734e39.
+Reviewed audit and Flat implementation commit: daab9208fbdd7f7caa18e83ebfedff6ae831b1f3.
+
+bash r4/flat/build.sh work/r4_header_audit/original work/r4_header_audit/native runtime/tkde-service-py/bin/python
+runtime/tkde-service-py/bin/python -I r4/flat/build_receipt.py work/r4_header_audit/original work/r4_header_audit/native r4/results/G0/header_audit/flat_build.json
+runtime/tkde-service-py/bin/python -I r4/tools/reproduce_header_audit.py --upstream prior/work/service_env/sources --license prior/work/service_env/sources/hnswlib_LICENSE.txt --r3-build work --r3-results outputs/RankingContracts_R3/results --r2-coverage prior/work/observed/hnswlib --r2-observer prior/work/service_env/work/native_observer/hnswlib --r4-flat work/r4_header_audit/native/hnswlib --scratch work/r4_header_audit/sealed_regeneration --output r4/results/G0/header_audit
+
+The regeneration script requires a previously nonexistent scratch directory. Substitute an empty destination on rerun. Its Python wrapper passes only relative artifact names to the frozen diff utility in a temporary staging directory. The utility's per-variant commands are equivalent to the following, and checker_runs.json records the actual exit status and stdout for each:
+python -I tools/header_diff_check.py original/hnswalg.h <variant>/hnswalg.h <report>.md

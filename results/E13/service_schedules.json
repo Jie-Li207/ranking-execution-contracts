@@ -1,0 +1,8 @@
+{
+  "schedules": 20,
+  "reason": "full twenty paired schedules",
+  "sqlite_scratch": "runtime/r3-recovered-20261129/scratch",
+  "sqlite_filesystem": "ext4",
+  "identical_e10_native_modules": true,
+  "identical_e10_cpu_placement": true
+}

@@ -1,0 +1,1971 @@
+{
+  "aggregation_command": "runtime/tkde-service-py/bin/python ./reporting/aggregate.py E19",
+  "aggregation_python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "aggregation_numpy": "1.26.4",
+  "git_commit_at_aggregation": "af442ba6bb5fbd8fcc41faebc05ef997378ce535",
+  "source_sha256": "b9f016fdf38165d0bb9f60303f0909827660a7203a146fddae117b9920c1f272",
+  "raw_provenance_sha256": "303747d9f40dd4a48b37b0b724c2601da22faa0092e77da7699616aa0f0b592a",
+  "completed_sha256": "e4a159a066524d08dc43c5467c7ba191a42582f48d32019c221bb08831f357d0",
+  "run": {
+    "inputs": {
+      "runtime/r3-recovered-20261129/e13_inputs/t2i_10000000_20261030.index": "1ab3a9530c14d89c1f084675c1f6f4d7cd01749c238afb59f4cd1e055572c139",
+      "runtime/r3-recovered-20261129/e13_inputs/t2i_10016384.fbin": "356cab138b4d988cd9146655df45e1b1c09628cd28eb175dc6f4138fdfd68ae9",
+      "runtime/tkde-service-inputs/queries.fbin": "4b9aabc321ca42a674d5854d1f95347deb902c489c7b49b34e38960f60dad784",
+      "runtime/r3-recovered-20261129/scratch/records_10000000_v1.sqlite": "8d5364572889c8c2fcaeb6653cd9ad045d9912594c3b3225070050c43fa38e36"
+    },
+    "binaries": {
+      "runtime/tkde-service-py/lib/python3.10/site-packages/hnswlib.cpython-310-x86_64-linux-gnu.so": "2e3b61d8c98f445fa05f692597b667641a42daf64b6dcd11a5733832d6e1fc1b",
+      "prior/work/service_env/work/native_observer/hnsw_observer.cpython-310-x86_64-linux-gnu.so": "1fde9e30a23df9216bf3d0d7d081fff46e22edba0b95a5a51bb913d6a4582591",
+      "./work/r4_header_audit/native/tkde_flat.cpython-310-x86_64-linux-gnu.so": "925be1558879fc9eb4e934ba84c8c12479836a44b5d1b225e51bff29604c3fed",
+      "runtime/tkde-r4-prod/native/r4_guard_beam.cpython-310-x86_64-linux-gnu.so": "edc747d16ab77d713ac564ff235b9ef79025b25244eaadb0f58655262af3a6b5",
+      "runtime/tkde-r4-prod/native/r4_guard_compact.cpython-310-x86_64-linux-gnu.so": "1a7a4b188991e2601795ffc120fbac7df176302dc9c25e33e79dd371ad312b6c"
+    },
+    "sources": {
+      "build_guards.py": "1eb1d019e0cf24aae7f6ecf810b85bdba4fb0e2083941aa131309499db8b3f7d",
+      "dev_smoke.py": "7bccccfcd464260c2ef4039898fcf67708133012809f54b36767eaaa417a0c7e",
+      "g0_anchor.py": "d392997db0e8bf2992607b7d59fa2ca575f427af6aed8dc0bbaba7ead392b976",
+      "gate.py": "166eddf8cb09107ee24c3501341685a273dedbab58082c6e445d22bc657c9b15",
+      "matched_runner.py": "718ca2948a1a73d03dd293817318b645161b2e9ffa5798683d1fad5840c2108a",
+      "policies.py": "e08d59195adc3136c55a269efbe5c0ecdf5ffe76d9f2a83bfd8cc32c6eadcdc8",
+      "release_replay.py": "f30d352433d87572b46bcb1a03f0f9decd231c6f317e5cba9c3a19dbd154033b",
+      "suite.py": "b9d90b8f83aa047dd2a3a989044b9756b3ad96eca94f359e9c9ff6c535a6d7a4"
+    },
+    "policy_order": {
+      "u16_m128_20261031": [
+        [
+          "none",
+          "na"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "flat8",
+          "na"
+        ]
+      ],
+      "u16_m128_20261032": [
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "none",
+          "na"
+        ]
+      ],
+      "u16_m128_20261033": [
+        [
+          "global",
+          "na"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "none",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ]
+      ],
+      "u16_m128_20261034": [
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "none",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "flat8",
+          "na"
+        ]
+      ],
+      "u16_m128_20261035": [
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "none",
+          "na"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ]
+      ],
+      "u16_m128_20261036": [
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "none",
+          "na"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ]
+      ],
+      "u16_m128_20261037": [
+        [
+          "none",
+          "na"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "compact",
+          "sized"
+        ]
+      ],
+      "u16_m128_20261038": [
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "none",
+          "na"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "flat32o",
+          "na"
+        ]
+      ],
+      "u16_m128_20261039": [
+        [
+          "global",
+          "na"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "none",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "flat8",
+          "na"
+        ]
+      ],
+      "u16_m128_20261040": [
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "none",
+          "na"
+        ]
+      ],
+      "u16_m128_20261041": [
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "none",
+          "na"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "flat8",
+          "na"
+        ]
+      ],
+      "u16_m128_20261042": [
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "none",
+          "na"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "flat32o",
+          "na"
+        ]
+      ],
+      "u16_m128_20261043": [
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "none",
+          "na"
+        ],
+        [
+          "flat32o",
+          "na"
+        ]
+      ],
+      "u16_m128_20261044": [
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "none",
+          "na"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "flat8",
+          "na"
+        ]
+      ],
+      "u16_m128_20261045": [
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "none",
+          "na"
+        ]
+      ],
+      "u16_m128_20261046": [
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "none",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ]
+      ],
+      "u16_m128_20261047": [
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "none",
+          "na"
+        ]
+      ],
+      "u16_m128_20261048": [
+        [
+          "none",
+          "na"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ]
+      ],
+      "u16_m128_20261049": [
+        [
+          "none",
+          "na"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ]
+      ],
+      "u16_m128_20261050": [
+        [
+          "global",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "none",
+          "na"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ]
+      ],
+      "u64_m128_20261031": [
+        [
+          "none",
+          "na"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "flat8",
+          "na"
+        ]
+      ],
+      "u64_m128_20261032": [
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "none",
+          "na"
+        ]
+      ],
+      "u64_m128_20261033": [
+        [
+          "global",
+          "na"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "none",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ]
+      ],
+      "u64_m128_20261034": [
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "none",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "flat8",
+          "na"
+        ]
+      ],
+      "u64_m128_20261035": [
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "none",
+          "na"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ]
+      ],
+      "u64_m128_20261036": [
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "none",
+          "na"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ]
+      ],
+      "u64_m128_20261037": [
+        [
+          "none",
+          "na"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "compact",
+          "sized"
+        ]
+      ],
+      "u64_m128_20261038": [
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "none",
+          "na"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "flat32o",
+          "na"
+        ]
+      ],
+      "u64_m128_20261039": [
+        [
+          "global",
+          "na"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "none",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "flat8",
+          "na"
+        ]
+      ],
+      "u64_m128_20261040": [
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "none",
+          "na"
+        ]
+      ],
+      "u64_m128_20261041": [
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "none",
+          "na"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "flat8",
+          "na"
+        ]
+      ],
+      "u64_m128_20261042": [
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "none",
+          "na"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "flat32o",
+          "na"
+        ]
+      ],
+      "u64_m128_20261043": [
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "none",
+          "na"
+        ],
+        [
+          "flat32o",
+          "na"
+        ]
+      ],
+      "u64_m128_20261044": [
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "none",
+          "na"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "flat8",
+          "na"
+        ]
+      ],
+      "u64_m128_20261045": [
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "none",
+          "na"
+        ]
+      ],
+      "u64_m128_20261046": [
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "none",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ]
+      ],
+      "u64_m128_20261047": [
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "none",
+          "na"
+        ]
+      ],
+      "u64_m128_20261048": [
+        [
+          "none",
+          "na"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ]
+      ],
+      "u64_m128_20261049": [
+        [
+          "none",
+          "na"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ]
+      ],
+      "u64_m128_20261050": [
+        [
+          "global",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "none",
+          "na"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ]
+      ],
+      "u16_m64_20261031": [
+        [
+          "none",
+          "na"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "flat8",
+          "na"
+        ]
+      ],
+      "u16_m64_20261032": [
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "none",
+          "na"
+        ]
+      ],
+      "u16_m64_20261033": [
+        [
+          "global",
+          "na"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "none",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ]
+      ],
+      "u16_m64_20261034": [
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "none",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "flat8",
+          "na"
+        ]
+      ],
+      "u16_m64_20261035": [
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "none",
+          "na"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ]
+      ],
+      "u16_m64_20261036": [
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "none",
+          "na"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ]
+      ],
+      "u16_m64_20261037": [
+        [
+          "none",
+          "na"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "compact",
+          "sized"
+        ]
+      ],
+      "u16_m64_20261038": [
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "none",
+          "na"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "flat32o",
+          "na"
+        ]
+      ],
+      "u16_m64_20261039": [
+        [
+          "global",
+          "na"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "none",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "flat8",
+          "na"
+        ]
+      ],
+      "u16_m64_20261040": [
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "none",
+          "na"
+        ]
+      ],
+      "u16_m64_20261041": [
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "none",
+          "na"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "flat8",
+          "na"
+        ]
+      ],
+      "u16_m64_20261042": [
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "none",
+          "na"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "flat32o",
+          "na"
+        ]
+      ],
+      "u16_m64_20261043": [
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "none",
+          "na"
+        ],
+        [
+          "flat32o",
+          "na"
+        ]
+      ],
+      "u16_m64_20261044": [
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "none",
+          "na"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "flat8",
+          "na"
+        ]
+      ],
+      "u16_m64_20261045": [
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "none",
+          "na"
+        ]
+      ],
+      "u16_m64_20261046": [
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "none",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ]
+      ],
+      "u16_m64_20261047": [
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "none",
+          "na"
+        ]
+      ],
+      "u16_m64_20261048": [
+        [
+          "none",
+          "na"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ]
+      ],
+      "u16_m64_20261049": [
+        [
+          "none",
+          "na"
+        ],
+        [
+          "global",
+          "na"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ]
+      ],
+      "u16_m64_20261050": [
+        [
+          "global",
+          "na"
+        ],
+        [
+          "compact",
+          "sized"
+        ],
+        [
+          "flat32o",
+          "na"
+        ],
+        [
+          "flat8",
+          "na"
+        ],
+        [
+          "compactNT",
+          "sized"
+        ],
+        [
+          "none",
+          "na"
+        ],
+        [
+          "flatSo",
+          "sized"
+        ]
+      ]
+    },
+    "capacities": {
+      "u16_m128": {
+        "default": {
+          "map_slots": 65536,
+          "log_entries": 32768
+        },
+        "sized": {
+          "map_slots": 8192,
+          "log_entries": 4096
+        }
+      },
+      "u64_m128": {
+        "default": {
+          "map_slots": 65536,
+          "log_entries": 32768
+        },
+        "sized": {
+          "map_slots": 32768,
+          "log_entries": 16384
+        }
+      },
+      "u16_m64": {
+        "default": {
+          "map_slots": 65536,
+          "log_entries": 32768
+        },
+        "sized": {
+          "map_slots": 8192,
+          "log_entries": 4096
+        }
+      }
+    },
+    "core_mask": [
+      0,
+      1,
+      2
+    ],
+    "scale": 10000000,
+    "touch_eligibility": {
+      "none": false,
+      "global": false,
+      "flat8": false,
+      "flat32g": false,
+      "flat32o": false,
+      "flatSg": false,
+      "flatSo": false,
+      "beam": true,
+      "compact": true,
+      "compactNT": false
+    },
+    "gate_sha256": "1394388c80c3235c94cc956f38677e0332bea977aa781316ecb457c577f2116a",
+    "headers": [
+      {
+        "variant": "B0",
+        "command": "g++ -std=c++17 -O3 -march=native -pthread -fvisibility=hidden -fPIC -shared -DTKDE_SNAPSHOT -I/usr/include/python3.10 -Iruntime/tkde-service-py/lib/python3.10/site-packages/pybind11/include -Iruntime/tkde-r4-prod/native/beam runtime/tkde-r4-prod/native/beam/beam_module.cpp -o runtime/tkde-r4-prod/native/r4_guard_beam.cpython-310-x86_64-linux-gnu.so",
+        "sha256": {
+          "prior/work/hnswlib-0.8.0/hnswlib/hnswalg.h": "0fb2c1b1d3aae1ea959b536f96844f3f3ae6a2f32ce063f2c31f93d84a7e5c32",
+          "runtime/tkde-r4-prod/native/beam/hnswlib/hnswalg.h": "d75d3f241a2093ffce637bd5bd0c01f565df20d1bba007158db4f9d1bc3dd12f",
+          "runtime/tkde-r4-prod/native/r4_guard_beam.cpython-310-x86_64-linux-gnu.so": "edc747d16ab77d713ac564ff235b9ef79025b25244eaadb0f58655262af3a6b5",
+          "runtime/tkde-r4-prod/native/beam/snapshot_index.hpp": "44d42b23f4487fdf5145da9d56490e6a0cbf478ab99129c33446fe1e27deef25",
+          "runtime/tkde-r4-prod/native/beam/beam_module.cpp": "e117f3cbdf46ffc35daabee483e3e746f013f4c95bd993b0118d015eed0a4b24",
+          "runtime/tkde-r4-prod/native/beam/beam_certificate.hpp": "77daa7ad3652b718cc9bdfda606960b833684fb0ef21b5fd4a46a56c30bb3ac2",
+          "./outputs/native/instrument.py": "ceb8f5e5ea45ecbfb33fe40af4a015323876605f2823a003fd3c5a7499ba21df"
+        }
+      },
+      {
+        "variant": "B2R",
+        "command": "g++ -std=c++17 -O3 -march=native -pthread -fvisibility=hidden -fPIC -shared -DTKDE_SNAPSHOT -I/usr/include/python3.10 -Iruntime/tkde-service-py/lib/python3.10/site-packages/pybind11/include -Iruntime/tkde-r4-prod/native/compact runtime/tkde-r4-prod/native/compact/beam_module.cpp -o runtime/tkde-r4-prod/native/r4_guard_compact.cpython-310-x86_64-linux-gnu.so",
+        "sha256": {
+          "prior/work/hnswlib-0.8.0/hnswlib/hnswalg.h": "0fb2c1b1d3aae1ea959b536f96844f3f3ae6a2f32ce063f2c31f93d84a7e5c32",
+          "runtime/tkde-r4-prod/native/compact/hnswlib/hnswalg.h": "f89dab189c9a63477fbf44135a774eaca3839ab88f511e5186e210e9f6d215a0",
+          "runtime/tkde-r4-prod/native/r4_guard_compact.cpython-310-x86_64-linux-gnu.so": "1a7a4b188991e2601795ffc120fbac7df176302dc9c25e33e79dd371ad312b6c",
+          "runtime/tkde-r4-prod/native/compact/snapshot_index.hpp": "1df9e1a16eee44156784345e48c4dbfb541b725643100a7223c8e70e248daa5b",
+          "runtime/tkde-r4-prod/native/compact/beam_module.cpp": "fc12d8d1b23322975f06e5d0a198a9172651a6eaed8da29264b186d79ac1163d",
+          "runtime/tkde-r4-prod/native/compact/beam_certificate.hpp": "88d51f6a43211af9dce9d527acabef1aaa2a240a729650e01f884982a5d32437",
+          "./r3/service/instrument.py": "67b92e04db70752681510263bc2048b8f6ec7316d9871f28e5ec0e4b7f74df01",
+          "runtime/tkde-r4-prod/native/compact/compact.hpp": "e7a9f05bfaccf56fa2d6f1789b93a1c43bf885d11001532026b2e5097cda5139"
+        }
+      }
+    ],
+    "flat_build": {
+      "git_head_at_receipt": "daab9208fbdd7f7caa18e83ebfedff6ae831b1f3",
+      "compiler": "g++-11 (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0",
+      "python": "3.10.12",
+      "pybind11": "2.13.6",
+      "platform": "Linux 6.18.58.1-microsoft-standard-WSL2",
+      "flags": "-std=c++17 -O3 -march=native -pthread -fvisibility=hidden -fPIC -shared",
+      "command": "bash flat/build.sh \"$UPSTREAM\" \"$PRIVATE_FLAT_BUILD\" \"$PYTHON\"",
+      "source_sha256": {
+        "build.sh": "33273f9dc62f092d6df06706582743a97cb3ac0c067656e71a488905bcbd3b77",
+        "instrument.py": "7ab4c95d2a77b40d54aa0fd96883ade05f2a150ece0fbcd1e7ba03be971ae0fe",
+        "flat_module.cpp": "bb52a52f099e487d2516ea76db585e21c2e7561dd846847cccf730ae0f4a37cd",
+        "versions.hpp": "5d166b0ef8f6eb513e5e6c707fe20f84fd329614403d2e3e887c23a854a0cf47"
+      },
+      "upstream_sha256": {
+        "bruteforce.h": "da1f179e99d8e5a4c39b5db0c681bccf3c63e797aaa4982620519f8e001cb2c6",
+        "hnswalg.h": "0fb2c1b1d3aae1ea959b536f96844f3f3ae6a2f32ce063f2c31f93d84a7e5c32",
+        "hnswlib.h": "54403db81f55fd28246114c5c9f683e663a2a55ad64903b56578c73e6db5ad2c",
+        "space_ip.h": "6a89b5275527fe3592a9b02ea4fc50293fdc68cbd9f7c1ec13683581e1ebbaf7",
+        "space_l2.h": "c599d024657896412250b4fde1a95e39f8bc55cccd263f36c8948fa35779edf1",
+        "stop_condition.h": "930da73eead77dff0c8c9f3281c5d12250051c90ef98fcfbab8f5f307bdae8d9",
+        "visited_list_pool.h": "8e5bab8d12b5ef26e3b603b656b8a1acba6738498d1d98f44c9fdb1cb0e25110"
+      },
+      "generated_sha256": {
+        "bruteforce.h": "da1f179e99d8e5a4c39b5db0c681bccf3c63e797aaa4982620519f8e001cb2c6",
+        "hnswalg.h": "60b63fdcd5b0c1838b229a681df3d6f122c9ef2988371deed78668daffd2c74a",
+        "hnswlib.h": "54403db81f55fd28246114c5c9f683e663a2a55ad64903b56578c73e6db5ad2c",
+        "space_ip.h": "6a89b5275527fe3592a9b02ea4fc50293fdc68cbd9f7c1ec13683581e1ebbaf7",
+        "space_l2.h": "c599d024657896412250b4fde1a95e39f8bc55cccd263f36c8948fa35779edf1",
+        "stop_condition.h": "930da73eead77dff0c8c9f3281c5d12250051c90ef98fcfbab8f5f307bdae8d9",
+        "visited_list_pool.h": "8e5bab8d12b5ef26e3b603b656b8a1acba6738498d1d98f44c9fdb1cb0e25110"
+      },
+      "binary_sha256": {
+        "tkde_flat.cpython-310-x86_64-linux-gnu.so": "925be1558879fc9eb4e934ba84c8c12479836a44b5d1b225e51bff29604c3fed"
+      }
+    },
+    "command": "runtime/tkde-service-py/bin/python ./service/suite.py --experiment E19 --mode wsl20 --snapshot runtime/r3-recovered-20261129/e13_inputs/t2i_10000000_20261030.index --gallery runtime/r3-recovered-20261129/e13_inputs/t2i_10016384.fbin --queries runtime/tkde-service-inputs/queries.fbin --db-template runtime/r3-recovered-20261129/scratch/records_10000000_v1.sqlite --input-audit ./results/G0/inputs/input_hashes.csv --scratch runtime/tkde-r4-prod/scratch --oracle-dir ./results/E19/oracles --out ./results/E19/runs/10000000 --gate ./results/G0/parity/verified.json --touch-eligibility policy --schedules 20",
+    "git_commit": "dc931f7d56b62c499a0a50b986268c692c3e6124",
+    "mode": "wsl20",
+    "schedules": 20,
+    "requests": 4096
+  },
+  "hash_verified_receipts": 420,
+  "requests": 1638400,
+  "bootstrap": {
+    "unit": "paired schedule",
+    "draws": 2000,
+    "seed": 20261030
+  },
+  "quantiles": "linear, across schedule-level metrics",
+  "result_csv_sha256": {
+    "distributions.csv": "bdd175c8decab466eb3fa5f8a2b9d2dc7c9c22d90e0368e035cba175cdd37616",
+    "paired.csv": "45351814bb8c61a52ad1da9eb9f417571e210051911b8bd003ca833e5e08c112",
+    "schedules.csv": "7b8249508b50ed0d603a2a4c7b252af5b495be3c8b70e5ebd56d9202b188a504",
+    "state_breakdown.csv": "4670d388c0b27e96b1d8dbdb7d334f536a80a82ffa32754cdfd809e5f3474f45"
+  }
+}

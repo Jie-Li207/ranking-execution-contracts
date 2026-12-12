@@ -1,0 +1,233 @@
+{
+  "objectives": [
+    {
+      "dataset": "WikiMEL",
+      "B": 5,
+      "method": "root_hit",
+      "n": 5169,
+      "recall_pct": 69.47185142193848,
+      "exclusion_pct": null
+    },
+    {
+      "dataset": "WikiMEL",
+      "B": 5,
+      "method": "opt_hit",
+      "n": 5169,
+      "recall_pct": 14.006577674598569,
+      "exclusion_pct": 85.3356548655446
+    },
+    {
+      "dataset": "WikiMEL",
+      "B": 10,
+      "method": "root_hit",
+      "n": 5169,
+      "recall_pct": 73.0508802476301,
+      "exclusion_pct": null
+    },
+    {
+      "dataset": "WikiMEL",
+      "B": 10,
+      "method": "opt_hit",
+      "n": 5169,
+      "recall_pct": 24.337396014703035,
+      "exclusion_pct": null
+    },
+    {
+      "dataset": "WikiMEL",
+      "B": 5,
+      "method": "attenuated",
+      "n": 5169,
+      "recall_pct": 69.49119752369897,
+      "exclusion_pct": 0.0
+    },
+    {
+      "dataset": "WikiMEL",
+      "B": 10,
+      "method": "attenuated",
+      "n": 5169,
+      "recall_pct": 73.01218804410911,
+      "exclusion_pct": null
+    },
+    {
+      "dataset": "WikiMEL",
+      "B": 5,
+      "method": "clipped",
+      "n": 5169,
+      "recall_pct": 57.922228670922806,
+      "exclusion_pct": 0.0
+    },
+    {
+      "dataset": "WikiMEL",
+      "B": 10,
+      "method": "clipped",
+      "n": 5169,
+      "recall_pct": 63.30044496034049,
+      "exclusion_pct": null
+    },
+    {
+      "dataset": "WikiMEL",
+      "B": 5,
+      "method": "pagerank",
+      "n": 5169,
+      "recall_pct": 66.93751209131361,
+      "exclusion_pct": null
+    },
+    {
+      "dataset": "WikiMEL",
+      "B": 10,
+      "method": "pagerank",
+      "n": 5169,
+      "recall_pct": 72.50918939833623,
+      "exclusion_pct": null
+    },
+    {
+      "dataset": "WikiMEL",
+      "B": 5,
+      "method": "joint_calibrated",
+      "n": 5169,
+      "recall_pct": 69.47185142193848,
+      "exclusion_pct": 0.0
+    },
+    {
+      "dataset": "WikiMEL",
+      "B": 10,
+      "method": "joint_calibrated",
+      "n": 5169,
+      "recall_pct": 73.0508802476301,
+      "exclusion_pct": null
+    },
+    {
+      "dataset": "RichpediaMEL",
+      "B": 5,
+      "method": "root_hit",
+      "n": 3562,
+      "recall_pct": 66.4795058955643,
+      "exclusion_pct": null
+    },
+    {
+      "dataset": "RichpediaMEL",
+      "B": 5,
+      "method": "opt_hit",
+      "n": 3562,
+      "recall_pct": 19.56765861875351,
+      "exclusion_pct": 77.6530039303762
+    },
+    {
+      "dataset": "RichpediaMEL",
+      "B": 10,
+      "method": "root_hit",
+      "n": 3562,
+      "recall_pct": 70.29758562605278,
+      "exclusion_pct": null
+    },
+    {
+      "dataset": "RichpediaMEL",
+      "B": 10,
+      "method": "opt_hit",
+      "n": 3562,
+      "recall_pct": 32.70634475014037,
+      "exclusion_pct": null
+    },
+    {
+      "dataset": "RichpediaMEL",
+      "B": 5,
+      "method": "attenuated",
+      "n": 3562,
+      "recall_pct": 66.47950589556429,
+      "exclusion_pct": 0.0
+    },
+    {
+      "dataset": "RichpediaMEL",
+      "B": 10,
+      "method": "attenuated",
+      "n": 3562,
+      "recall_pct": 70.29758562605278,
+      "exclusion_pct": null
+    },
+    {
+      "dataset": "RichpediaMEL",
+      "B": 5,
+      "method": "clipped",
+      "n": 3562,
+      "recall_pct": 55.92363840539023,
+      "exclusion_pct": 0.0
+    },
+    {
+      "dataset": "RichpediaMEL",
+      "B": 10,
+      "method": "clipped",
+      "n": 3562,
+      "recall_pct": 60.668163952835485,
+      "exclusion_pct": null
+    },
+    {
+      "dataset": "RichpediaMEL",
+      "B": 5,
+      "method": "pagerank",
+      "n": 3562,
+      "recall_pct": 61.87535092644582,
+      "exclusion_pct": null
+    },
+    {
+      "dataset": "RichpediaMEL",
+      "B": 10,
+      "method": "pagerank",
+      "n": 3562,
+      "recall_pct": 68.75350926445817,
+      "exclusion_pct": null
+    },
+    {
+      "dataset": "RichpediaMEL",
+      "B": 5,
+      "method": "joint_calibrated",
+      "n": 3562,
+      "recall_pct": 66.47950589556429,
+      "exclusion_pct": 0.0
+    },
+    {
+      "dataset": "RichpediaMEL",
+      "B": 10,
+      "method": "joint_calibrated",
+      "n": 3562,
+      "recall_pct": 70.29758562605278,
+      "exclusion_pct": null
+    }
+  ],
+  "slices": [
+    {
+      "run": "WikiMEL_author3_t0.6_nall",
+      "B": 5,
+      "slice": "no_train_dev_image_overlap",
+      "n": 4170,
+      "opt_recall": 0.1510791366906475,
+      "root_recall": 0.6865707434052758,
+      "delta": {
+        "mean": -0.5354916067146283,
+        "lo": -0.5501566342945735,
+        "hi": -0.5204584627734531,
+        "clusters": 4063,
+        "n": 4170
+      }
+    },
+    {
+      "run": "WikiMEL_author3_t0.6_nall",
+      "B": 5,
+      "slice": "gold_QID_unseen_train",
+      "n": 2970,
+      "opt_recall": 0.1447811447811448,
+      "root_recall": 0.6562289562289563,
+      "delta": {
+        "mean": -0.5114478114478115,
+        "lo": -0.5299154573303859,
+        "hi": -0.4936067832564855,
+        "clusters": 2918,
+        "n": 2970
+      }
+    }
+  ],
+  "fast128_B5_delta_pp": {
+    "wikidiverse_fast128_s101_t0.6_n256": -43.359375,
+    "wikidiverse_fast128_s102_t0.6_n256": -42.578125,
+    "wikidiverse_fast128_s103_t0.6_n256": -39.0625
+  }
+}

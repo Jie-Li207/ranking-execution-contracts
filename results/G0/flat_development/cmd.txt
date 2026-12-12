@@ -1,0 +1,4 @@
+Scope: 256 sealed development queries on the 100k snapshot, before and after 16 insertions.
+Reviewed source: daab9208fbdd7f7caa18e83ebfedff6ae831b1f3; actual native and raw input SHA-256 values in development_parity.json.
+
+taskset -c 7 runtime/tkde-service-py/bin/python -I r4/flat/dev_parity.py --data prior/work/data --flat8 prior/work/service_env/work/native_observer/hnsw_observer.cpython-310-x86_64-linux-gnu.so --flat work/r4_header_audit/native/tkde_flat.cpython-310-x86_64-linux-gnu.so --output r4/results/G0/flat_development

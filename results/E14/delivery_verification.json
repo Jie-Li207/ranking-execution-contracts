@@ -1,0 +1,11 @@
+{
+  "stage": "E14",
+  "checked_at": "2026-11-29T23:17:45.154671+08:00",
+  "grid_rows": 60,
+  "schedule_rows": 1200,
+  "verified": 1200,
+  "na_rows": 0,
+  "raw_request_npz_sha256_rechecked": 1200,
+  "source": "./results/E14/paired.csv",
+  "source_sha256": "55f7c0776485a578130d9073b3aad4d4144509e0f502759f1edbf5f022bd0ff5"
+}

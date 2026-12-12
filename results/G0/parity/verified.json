@@ -1,0 +1,12 @@
+{
+  "mode": "confirmation",
+  "scale": 1000000,
+  "queries": 2048,
+  "commit": "06254d5b6a2dcf062a25507d9003e040a349f4e5",
+  "hashes": {
+    "parity.csv": "65cdeb1b2915dcc2f592273dc67a8dc53e292d3105a2b7337c91be39e9540006",
+    "parity.npz": "c63f5a2866827d45eb56dc76964f8680829caf4eb07ea32039789bb9d76a5485",
+    "provenance.json": "e01aed98d91e5d7c1a1a6c0786b1fbd27d7f2a22379bc4b1036082568e40c798",
+    "cmd.txt": "0cb7f7d288b44c0d55107b98adc921b8f2ad1380057d8fd928e98daece430138"
+  }
+}

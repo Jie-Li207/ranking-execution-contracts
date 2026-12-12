@@ -1,0 +1,4 @@
+scale,seed,check,condition,events,violations
+100000,20261030,P3_delete_all_lists,delete_1pct,106534,0
+100000,20261030,P3_delete_neighbor_bytes,delete_1pct,13218176,0
+100000,20261030,P3_delete_header_flag_only,delete_1pct,1000,0

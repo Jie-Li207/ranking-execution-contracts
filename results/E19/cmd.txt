@@ -1,0 +1,4 @@
+runtime/tkde-service-py/bin/python ./service/suite.py --experiment E19 --mode wsl20 --snapshot runtime/r3-recovered-20261129/e13_inputs/t2i_10000000_20261030.index --gallery runtime/r3-recovered-20261129/e13_inputs/t2i_10016384.fbin --queries runtime/tkde-service-inputs/queries.fbin --db-template runtime/r3-recovered-20261129/scratch/records_10000000_v1.sqlite --input-audit ./results/G0/inputs/input_hashes.csv --scratch runtime/tkde-r4-prod/scratch --oracle-dir ./results/E19/oracles --out ./results/E19/runs/10000000 --gate ./results/G0/parity/verified.json --touch-eligibility policy --schedules 20
+Experiment git dc931f7d56b62c499a0a50b986268c692c3e6124
+runtime/tkde-service-py/bin/python ./reporting/aggregate.py E19
+Aggregation git af442ba6bb5fbd8fcc41faebc05ef997378ce535

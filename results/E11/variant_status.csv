@@ -1,0 +1,4 @@
+variant,status,criterion,value,evidence
+B2_literal,stopped_before_confirmation,native_false_admission,1,development/upstream_answers.csv; development/guard.log
+B2R,passed,1M+1024_median_bytes,1552.5,coverage.csv
+B3,not_triggered,1M+1024_median_bytes>3000,1552.5,coverage.csv

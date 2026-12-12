@@ -18,7 +18,7 @@ sys.path.insert(0, str(r / 'work/deps'))
 sp = importlib.util.spec_from_file_location('native', r / 'vendor/OpenMEL-main/maximum_spanning.py')
 native = importlib.util.module_from_spec(sp)
 sp.loader.exec_module(native)
-tag = f'{args.dataset}_author{args.mode}_t{args.threshold:g}_n{args.limit or 'all'}'
+tag = f'{args.dataset}_author{args.mode}_t{args.threshold:g}_n{args.limit or "all"}'
 out = r / 'results/author_objective' / tag
 out.mkdir(parents=True, exist_ok=True)
 a = np.load(r / 'results/author_reproduction' / args.dataset / f'controlled_inputs_{args.mode}.npz')

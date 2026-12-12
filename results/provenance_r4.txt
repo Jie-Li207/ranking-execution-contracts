@@ -1,0 +1,207 @@
+Input/toolchain audit captured 2026-11-30T03:38:16.224153+00:00
+Windows host Windows-10-10.0.26300-SP0
+Distribution Ubuntu-22.04
+R4 branch tkde-r4-experiments
+R3 source baseline 7b0c1f6348c6277c304cab671d3280970b734e39
+R4 commit at audit 3c08cc3b9c0712c0c0a3a880ed4b1e28278e508f
+R4 preregistration commit cb2bc635b077453664c317f50bfa7c6d8bb4d3be
+hnswlib v0.8.0; upstream commit 3f3429661187e4c24a490a0f148fc6bc89042b3d (R3 provenance). Source archive, all seven upstream headers and original native modules rehashed.
+NumPy 1.26.4 installed git revision 9815c16f449e12915ef35a8255329ba26dacd5c0
+pybind11 2.13.6 upstream release-tag commit a2e59f0e7065404b44dfe92a28aca47ba1378dc4. Installed pip distribution omits a VCS field; original tagged wheel SHA-256 recorded in G0/inputs/partitions_and_auxiliary_hashes.json.
+CPython 3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]; Ubuntu package source identifier below. Installed CPython exposes no VCS revision.
+SQLite 3.37.2; sqlite_source_id() 2022-01-06 13:25:41 872ba256cbf61d9290b571c0e6d82a20c224ca3ad82971edc46b29818d5dalt1
+Original native core mask [0, 1, 2]
+R4 requested compiler flags -std=c++17 -O3 -march=native -pthread -fvisibility=hidden -fPIC -shared
+R3 B2R compiler flags -std=c++17 -O3 -march=native -pthread -fvisibility=hidden -fPIC -shared -DTKDE_SNAPSHOT
+WSL configuration SHA-256 32ead113a1c108d15dc4d4c9774bf745adbc4d3d5a8b9176e8f0f245fdf1400a
+[wsl2]
+memory=22GB
+swap=16GB
+networkingMode=mirrored
+autoProxy=true
+
+
+$ uname -a
+Linux localhost 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+
+$ lscpu
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           42 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  14
+On-line CPU(s) list:                     0-13
+Vendor ID:                               GenuineIntel
+Model name:                              Intel(R) Core(TM) Ultra 5 225H
+CPU family:                              6
+Model:                                   197
+Thread(s) per core:                      1
+Core(s) per socket:                      14
+Socket(s):                               1
+Stepping:                                2
+BogoMIPS:                                7372.80
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid tsc_known_freq pni pclmulqdq vmx ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 xsaves avx_vnni vnmi umip waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize ibt flush_l1d arch_capabilities
+Virtualization:                          VT-x
+Hypervisor vendor:                       Microsoft
+Virtualization type:                     full
+L1d cache:                               672 KiB (14 instances)
+L1i cache:                               896 KiB (14 instances)
+L2 cache:                                42 MiB (14 instances)
+L3 cache:                                18 MiB (1 instance)
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0-13
+Vulnerability Gather data sampling:      Not affected
+Vulnerability Ghostwrite:                Not affected
+Vulnerability Indirect target selection: Not affected
+Vulnerability Itlb multihit:             Not affected
+Vulnerability L1tf:                      Not affected
+Vulnerability Mds:                       Not affected
+Vulnerability Meltdown:                  Not affected
+Vulnerability Mmio stale data:           Not affected
+Vulnerability Old microcode:             Not affected
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Mitigation; Enhanced IBRS
+Vulnerability Spec rstack overflow:      Not affected
+Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; IBPB conditional; PBRSB-eIBRS SW sequence; BHI BHI_DIS_S
+Vulnerability Srbds:                     Not affected
+Vulnerability Tsa:                       Not affected
+Vulnerability Tsx async abort:           Not affected
+Vulnerability Vmscape:                   Not affected
+
+$ free -h
+total        used        free      shared  buff/cache   available
+Mem:            21Gi       762Mi        19Gi       4.0Mi       1.4Gi        20Gi
+Swap:           16Gi          0B        16Gi
+
+$ g++ --version
+g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0
+Copyright (C) 2021 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+$ cat /etc/os-release
+PRETTY_NAME="Ubuntu 22.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="22.04"
+VERSION="22.04.5 LTS (Jammy Jellyfish)"
+VERSION_CODENAME=jammy
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=jammy
+
+$ dpkg-query -W python3.10 g++-11 libsqlite3-0
+g++-11	11.4.0-1ubuntu1~22.04.3
+libsqlite3-0:amd64	3.37.2-2ubuntu0.8
+python3.10	3.10.12-1~22.04.18
+
+$ findmnt -n -o TARGET,FSTYPE,OPTIONS -T /var/tmp
+/      ext4   rw,relatime,discard,errors=remount-ro,data=ordered
+
+$ taskset -pc 1
+pid 1's current affinity list: 0-13
+
+Original native identities and independently opened template signatures
+{
+  "executable": "runtime/tkde-service-py/bin/python",
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "python_git": [
+    "CPython",
+    "",
+    ""
+  ],
+  "system_python": "CPython",
+  "numpy": "1.26.4",
+  "numpy_git": "9815c16f449e12915ef35a8255329ba26dacd5c0",
+  "pybind11": "2.13.6",
+  "pybind11_include": "runtime/tkde-service-py/lib/python3.10/site-packages/pybind11/include",
+  "hnswlib": "0.8.0",
+  "sqlite": "3.37.2",
+  "sqlite_source_id": "2022-01-06 13:25:41 872ba256cbf61d9290b571c0e6d82a20c224ca3ad82971edc46b29818d5dalt1",
+  "modules": {
+    "hnswlib": {
+      "path": "runtime/tkde-service-py/lib/python3.10/site-packages/hnswlib.cpython-310-x86_64-linux-gnu.so",
+      "sha256": "2e3b61d8c98f445fa05f692597b667641a42daf64b6dcd11a5733832d6e1fc1b",
+      "variant": null
+    },
+    "hnsw_observer": {
+      "path": "prior/work/service_env/work/native_observer/hnsw_observer.cpython-310-x86_64-linux-gnu.so",
+      "sha256": "1fde9e30a23df9216bf3d0d7d081fff46e22edba0b95a5a51bb913d6a4582591",
+      "variant": null
+    },
+    "tkde_snapshot": {
+      "path": "prior/work/semantics/beam/tkde_snapshot.cpython-310-x86_64-linux-gnu.so",
+      "sha256": "d59eced41db2b3dfbfb8c2ee7f280a8a8c14eeae4c0c2242cf3445e53910e969",
+      "variant": null
+    },
+    "tkde_compact_service": {
+      "path": "runtime/r3-recovered-20261129/native/tkde_compact_service.cpython-310-x86_64-linux-gnu.so",
+      "sha256": "f747fdf3a24783758d7ff28be975e57d4a14e3eec36db28d08a79e1e40db5686",
+      "variant": "B2R"
+    }
+  },
+  "sqlite_template_checks": {
+    "100000": {
+      "path": "runtime/r3-recovered-20261129/scratch/records_100000_v1.sqlite",
+      "columns": [
+        "count",
+        "min_id",
+        "max_id",
+        "min_revision",
+        "max_revision"
+      ],
+      "signature": [
+        100000,
+        0,
+        99999,
+        0,
+        0
+      ],
+      "create_sql": "CREATE TABLE record(id integer primary key,revision integer not null)",
+      "mode": "read-only immutable"
+    },
+    "1000000": {
+      "path": "runtime/r3-recovered-20261129/scratch/records_1000000_v1.sqlite",
+      "columns": [
+        "count",
+        "min_id",
+        "max_id",
+        "min_revision",
+        "max_revision"
+      ],
+      "signature": [
+        1000000,
+        0,
+        999999,
+        0,
+        0
+      ],
+      "create_sql": "CREATE TABLE record(id integer primary key,revision integer not null)",
+      "mode": "read-only immutable"
+    },
+    "10000000": {
+      "path": "runtime/r3-recovered-20261129/scratch/records_10000000_v1.sqlite",
+      "columns": [
+        "count",
+        "min_id",
+        "max_id",
+        "min_revision",
+        "max_revision"
+      ],
+      "signature": [
+        10000000,
+        0,
+        9999999,
+        0,
+        0
+      ],
+      "create_sql": "CREATE TABLE record(id integer primary key,revision integer not null)",
+      "mode": "read-only immutable"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "threshold": 3.0,
+    "full_R5_pct": 19.62890625,
+    "split_R5_pct": 18.1640625,
+    "top1_changes": 620,
+    "top10_set_changes": 894,
+    "joined_type_changes": 436
+  },
+  {
+    "threshold": 4.2,
+    "full_R5_pct": 25.0,
+    "split_R5_pct": 23.92578125,
+    "top1_changes": 406,
+    "top10_set_changes": 849,
+    "joined_type_changes": 304
+  },
+  {
+    "threshold": 6.0,
+    "full_R5_pct": 27.24609375,
+    "split_R5_pct": 28.41796875,
+    "top1_changes": 129,
+    "top10_set_changes": 440,
+    "joined_type_changes": 86
+  }
+]

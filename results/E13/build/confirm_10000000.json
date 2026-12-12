@@ -1,0 +1,14 @@
+{
+  "query_pool": "confirm",
+  "queries": 2048,
+  "scale": 10000000,
+  "append": 0,
+  "epochs": 1,
+  "base": "work/large/input/t2i_10016384.fbin",
+  "query_source": "prior/work/data/queries.fbin",
+  "metric": "inner product, exhaustive tiled FP64 BLAS on original float32 vectors, ascending label ties",
+  "torch": "2.6.0+cu124",
+  "device": "cuda:0",
+  "seconds": 40.132552600000054,
+  "implementation_sha256": "07000f21d5319ad4db31fc0fd5711e232620b4af8cadeab5e0041bfd1d1e9452"
+}

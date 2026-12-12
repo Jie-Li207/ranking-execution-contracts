@@ -1,0 +1,2 @@
+runtime/tkde-service-py/bin/python ./service/gate.py --mode confirmation --n 1000000 --gallery runtime/tkde-service-inputs/base.fbin --queries runtime/tkde-service-inputs/queries.fbin --snapshot runtime/tkde-service-inputs/1000000_20261030.index --header-provenance runtime/tkde-r4-prod/native/guard_build.json --flat-provenance ./results/G0/header_audit/flat_build.json --out ./results/G0/parity --commit 06254d5b6a2dcf062a25507d9003e040a349f4e5
+Git 06254d5b6a2dcf062a25507d9003e040a349f4e5

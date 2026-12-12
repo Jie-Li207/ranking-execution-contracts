@@ -1,0 +1,4 @@
+runtime/tkde-service-py/bin/python ./service/g0_anchor.py --artifact ./ --experiment E10 --mode wsl20 --scale 1000000 --cpus 0,1,2 --snapshot runtime/tkde-service-inputs/1000000_20261030.index --gallery runtime/tkde-service-inputs/base.fbin --queries runtime/tkde-service-inputs/queries.fbin --compact B2R --out ./results/G0/anchor/run --scratch runtime/tkde-r4-prod/scratch --oracle-dir ./results/G0/anchor/run/oracles
+Experiment git 3246ea781a027924524649790543db8596953e8c
+runtime/tkde-service-py/bin/python ./reporting/aggregate.py G0
+Aggregation git af442ba6bb5fbd8fcc41faebc05ef997378ce535

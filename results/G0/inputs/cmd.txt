@@ -1,0 +1,10 @@
+Working directory: .
+Original R3 commit 7b0c1f6348c6277c304cab671d3280970b734e39
+R4 preregistration commit cb2bc635b077453664c317f50bfa7c6d8bb4d3be
+R4 HEAD observed during environment audit 3c08cc3b9c0712c0c0a3a880ed4b1e28278e508f
+python -I -B work/r4_input_audit/audit_inputs.py --pack work/r4_pack_input/RankingContracts_ExperimentPack_R4 --prior-work prior/work --output work/r4_input_audit/evidence --distro Ubuntu-22.04
+git -c credential.interactive=never ls-remote --tags https://github.com/pybind/pybind11.git refs/tags/v2.13.6 refs/tags/v2.13.6^{}
+python -I -B work/r4_input_audit/environment.py --pack work/r4_pack_input/RankingContracts_ExperimentPack_R4 --prior-work prior/work --r3-bundle outputs/RankingContracts_R3 --r4 r4 --output work/r4_input_audit/evidence --oracles work/r3_service_oracles --bootstrap work/r3_service_bootstrap --distro Ubuntu-22.04
+python -I -B work/r4_input_audit/publish.py
+
+The scripts in code/ are byte-identical copies of these working scripts. The exact subordinate runtime commands are listed in environment_commands.txt.

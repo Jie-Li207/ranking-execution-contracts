@@ -1,0 +1,4 @@
+Native guard implementation commit a5b8c69; regression reproduction b327d3c.
+bash r3/compact/build.sh
+bash r3/compact/run_fuzz.sh
+After baseline small CSV lookup was corrected: bash r3/compact/run_fuzz.sh --resume-summary

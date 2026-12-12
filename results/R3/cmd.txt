@@ -1,0 +1,2 @@
+Preflight implementation 2aa4dd10b07f5a294b27a5c4500d658730da8778
+python -B ./r3/preflight.py ./work/r3_pack prior/work ./results work/large/input/e15_1010000.fbin

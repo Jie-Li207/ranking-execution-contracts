@@ -1,0 +1,17 @@
+{
+  "verified_utc": "2026-11-29T17:10:59.479793+00:00",
+  "first_failure": "Initial child interpreter could not import torch",
+  "second_failure": "Duplicate k keyword during receipt construction after exact calculation",
+  "correction": "Use the E12 CUDA virtual environment; compare verified top-k and query count with frozen identity before merging metadata",
+  "cuda_runtime_fix_commit": "79bcee3",
+  "metadata_fix_commit": "7b367a3",
+  "snapshot_sha256": "1ab3a9530c14d89c1f084675c1f6f4d7cd01749c238afb59f4cd1e055572c139",
+  "exact_sha256": "f45e5e2e0c876b777a7db264f08e818a9249aab0b23362cc5549991362dfd6f2",
+  "logs": [
+    "exhaustive.log",
+    "controller_attempts.log",
+    "cmd.txt"
+  ],
+  "queries": 2048,
+  "k": 10
+}

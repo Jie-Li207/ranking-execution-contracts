@@ -1,0 +1,14 @@
+[
+  {
+    "variant": "r4_guard_beam",
+    "exit": 0,
+    "stdout": "hunks=9 removed=5 added=22 unmoved_removed=0 moved=4 hooks=16",
+    "stderr": ""
+  },
+  {
+    "variant": "r4_guard_compact",
+    "exit": 0,
+    "stdout": "hunks=10 removed=5 added=23 unmoved_removed=0 moved=4 hooks=17",
+    "stderr": ""
+  }
+]

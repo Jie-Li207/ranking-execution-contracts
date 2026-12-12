@@ -1,31 +1,40 @@
 # Ranking and Execution Contracts in Graph-Enhanced Multimodal Retrieval
 
-Core implementation for rooted candidate selection, graph reranking, cohort dependence, and native vector-search reuse across updates. This repository contains executable source and dependency specifications. Data, model checkpoints, descriptors, generated results, and caches are obtained or generated locally.
+This repository contains the implementation and compact experiment records for the IEEE TKDE submission. Start with the [artifact map](ARTIFACT_MAP.md) for the exact files, fields, filters and units behind Tables I–XIV, Figures 1–5 and supplementary Tables S1–S13. [R3 and R4 reproduction](R4.md) covers acquisition, original run provenance, checksums and native builds.
 
-Code and numerical evidence are provided in the [research artifact](https://github.com/Jie-Li207/ranking-execution-contracts/releases/tag/research-artifact). Download [operator results](https://github.com/Jie-Li207/ranking-execution-contracts/releases/download/research-artifact/retrieval-contracts-operator-results.zip) for rooted selection, reranking, cohort and cross-budget experiments, and [native update results](https://github.com/Jie-Li207/ranking-execution-contracts/releases/download/research-artifact/retrieval-contracts-update-results.zip) for adjacency-read certificates and matched-interface cache workloads. Both evidence archives are needed to inspect all results in the paper. The [core source ZIP](https://github.com/Jie-Li207/ranking-execution-contracts/releases/download/research-artifact/retrieval-contracts-code.zip) contains no data, model weights or generated results.
+## Verify the published results
 
-## Paper-to-artifact map
+From the repository root with Python and NumPy, run the following checks. They read the committed records without downloading vector indexes or rerunning the service.
 
-Use both result archives. Paths below are relative to the indicated extracted archive; the operator archive also contains the machine-readable `manuscript_evidence_map.json`. Older maps under `provenance/` describe earlier displays and are retained only for traceability.
+~~~bash
+python -B scripts/setprefix_check.py
+python -B scripts/check_records.py
+~~~
 
-| Paper item | Evidence |
+The first command enumerates the Section S1 counterexample. The second checks provenance, reconstructs the paired service statistics and verifies native recall and replay counts. Use `python -B scripts/service_figures.py` with Matplotlib and NumPy to regenerate Figures 3–5 locally. For Tables II–IV, pass the downloaded [operator archive](https://github.com/Jie-Li207/ranking-execution-contracts/releases/download/research-artifact/retrieval-contracts-operator-results.zip) to [operator_tables.py](scripts/operator_tables.py).
+
+| Submission item | Starting point |
 |---|---|
-| Table I | Analytical contracts; core work/directed_objective_core.py, work/budget_cache.py and work/native_observer/observer.cpp. |
-| Table II | operator: native/*_query_results.json. |
-| Table III | operator: enumerated/*.csv, statistics/ and oracle_inputs/. |
-| Table IV | operator: controls/*.csv; select the displayed weight, operator and partition. |
-| Table V | operator: results/rev3/common_rank_depth.json and visual/. |
-| Table VI | operator: rev7/cohort64_*.npz, rev7/cohort_controls_summary.json and rev7/consumer_summary.json. |
-| Table VII | update: results/service_summary_matched.json and results/service_summary_timing_followup_matched.json; underlying records in service_confirmation_matched/ and service_timing_followup_matched/. |
-| Table VIII | operator: native_20261030/results/native_ann/*confirmation/summary.json and outputs.npz. |
-| Table IX | update: results/update_confirmation/*/summary.json and before/after arrays; results/update_exact/ holds exact-neighbor controls. |
-| Figure 1 | operator: figures/figure1_certificate.json and figures/figure1_image_provenance.json. |
-| Figure 2 | Conceptual paired-audit architecture; no measured curve or numerical aggregate. |
-| Figure 3 | operator: timing/scale_132460_timings.json, all64 original queries. |
-| Figure 4 | operator: results/rev3/superglobal_*_test_queries.json. |
-| Figure 5 | operator: figures/figure5_cases.json and figures/figure5_image_provenance.json. |
-| Figure 6 | operator: visual/*.npz; replaced top-ten members versus partition AP minus full-cohort AP. |
+| Tables I–IV · contracts, transfer, cohorts and sets | [Operator records](evidence/operator/) and [core algorithms](work/) |
+| Table V · hnswlib conformance | [E15 P1/P3](results/E15/conformance.csv) and [E20 P2/P4](results/E20/replay.csv) |
+| Table VI · coverage and Table VII · certificate cost | [Earlier Flat and Tiered](evidence/earlier_round/E1_E5_measured_wsl.csv), [E11](results/E11/coverage.csv) and [E13](results/E13/coverage.csv) |
+| Table VIII · quantization and deletion bitmap | [FP16/BF16 and bitmap reproduction](exp_1m_bitset/README.md), [three-build summary](bf16_check/summary_100k_3seed_sift_t2i_fp16_vs_bf16.csv) and [false-admission regression](scripts/table_viii.py) |
+| Table IX and S11 · controlled service grid | [E16](results/E16/paired.csv), [E17](results/E17/paired.csv) and [E19](results/E19/paired.csv) |
+| Table X, S5 and S10 · state and ablation | [1M](results/E16/state_breakdown.csv) and [10M](results/E19/state_breakdown.csv) memory, [E18 paired contrasts](results/E18/ablation.csv) |
+| Tables XI–XIII · Zipf, high-write cells and reuse baselines | [E14](results/E14/paired.csv), [E17](results/E17/paired.csv), [E19](results/E19/paired.csv) and [E12](results/E12/tradeoff.csv) |
+| Table XIV and S13 · preregistered hypotheses | [Protocol](results/PREREGISTRATION.md) and [H7–H14](results/hypotheses.csv) |
 
+In the 256-append 1M/64 MiB cell, the **920-run E16 grid** gives marginal hit-rate medians of 44.32% and 30.99% (+13.33 pp). The independent **240-run E18 ablation** reports **+13.43 pp**, the median of 20 within-schedule differences. Both analyses pair speedups by schedule. See [the two intervals](ARTIFACT_MAP.md#what-to-check-first).
+
+The native 1M service Recall@10 in Table XIII is **0.93234**. The [10M pre-update recall](results/E13/recall.csv) in Section IV-A is **0.86235** (17,661/20,480).
+
+## Eligibility changes and resets
+
+Full and Narrow track per-vertex eligibility versions. The compact guard stores eligibility changes in a growable vector in the [offline experiments](r3/compact/validation.hpp) and in a fixed array of 15 writer-transaction ranges in the [service](r3/service/snapshot_index.hpp). The `generation` counter advances only when the adjacency logs and map reset. The service checks the eligibility-history capacity separately. The [1-bit bitmap](exp_1m_bitset/validation.hpp) applies to monotone soft deletions.
+
+## Earlier experiments and optional data
+
+The [research artifact](https://github.com/Jie-Li207/ranking-execution-contracts/releases/tag/research-artifact) preserves the earlier [operator results](https://github.com/Jie-Li207/ranking-execution-contracts/releases/download/research-artifact/retrieval-contracts-operator-results.zip), [native update results](https://github.com/Jie-Li207/ranking-execution-contracts/releases/download/research-artifact/retrieval-contracts-update-results.zip) and [original sources](https://github.com/Jie-Li207/ranking-execution-contracts/releases/download/research-artifact/retrieval-contracts-code.zip). The instructions below describe those studies. Use a separate working copy when regenerating results. Keep large inputs outside version control and check their [SHA-256 values](results/G0/inputs/input_hashes.csv).
 
 ## Installation
 
@@ -164,17 +173,17 @@ python work/verify_contract_results.py results/rev7
 
 The grid reports every fixed configuration and selects using 128 development queries, including an identity option. These are follow-up analyses of previously evaluated test inputs. Cheb-GR uses the released function at pinned commit `a3f67722b7c87fe3c4f1e0b80055b9487875a3ad`; the experiments transfer that function to frozen entity descriptors and do not reproduce its trained person-reidentification encoder. The 1,024-query cohort workload fixes a 2,472-entity union of initial top-five candidates across every partition. This is a second-stage pool after a full-KB scan, not a full-KB dense graph. Float32, float64, arrival-order and seeded-partition outputs are retained separately. Cache replay is a controlled local trace over real queries, not a production-service measurement.
 
-The source archive contains no checkpoints, data caches, generated results or historical logs. The [operator-results archive](https://github.com/Jie-Li207/ranking-execution-contracts/releases/download/research-artifact/retrieval-contracts-operator-results.zip) contains compact predictions, timings, graph weights and correction records, without images or model weights. Extract it to an `evidence` directory and run:
+The [operator-results archive](https://github.com/Jie-Li207/ranking-execution-contracts/releases/download/research-artifact/retrieval-contracts-operator-results.zip) contains compact predictions, timings, graph weights and correction records, without images or model weights. Extract it under `local/operator` in a separate checkout and run:
 
 ```bash
-python work/verify_contract_results.py evidence/rev7
-python work/verify_evidence.py evidence
-python work/verify_evidence.py evidence --solve
-python work/verify_repeat.py evidence
-python work/export_evidence_tables.py evidence
+python work/verify_contract_results.py local/operator/rev7
+python work/verify_evidence.py local/operator
+python work/verify_evidence.py local/operator --solve
+python work/verify_repeat.py local/operator
+python work/export_evidence_tables.py local/operator
 ```
 
-The first two commands reaggregate stored predictions and verify hashes; they do not rerun encoders. `--solve` additionally performs new exact optimization on 128 saved graphs per primary dataset and all four budgets. The exporter writes source tables and measured-figure data under `evidence/generated`; the evidence map identifies each supported manuscript display. The operator-results archive preserves the historical outputs and adds `repeat_20261029/`: a complete operator repeat on the same stored representations and all 27 executing SQLite runs. `verify_repeat.py` checks repeated output arrays, workload identities, cache outcomes and measured latency summaries. The exporter uses the repeat timings when present. These checks are distinct from full encoder inference and from independent external replication.
+The first two commands reaggregate stored predictions and verify hashes; they do not rerun encoders. `--solve` additionally performs new exact optimization on 128 saved graphs per primary dataset and all four budgets. The exporter writes source tables and measured-figure data under `local/operator/generated`; the current [artifact map](ARTIFACT_MAP.md) identifies the submission displays. The operator-results archive preserves the historical outputs and adds `repeat_20261029/`: a complete operator repeat on the same stored representations and all 27 executing SQLite runs. `verify_repeat.py` checks repeated output arrays, workload identities, cache outcomes and measured latency summaries. The exporter uses the repeat timings when present. These checks are distinct from full encoder inference and from independent external replication.
 
 ## Crossed encoders and executing SQLite workload
 
@@ -196,7 +205,7 @@ The SQLite runner executes Cheb-GR on actual cache misses, writes result rows an
 The traversal-to-sort admission check uses `0 <= edge_weight <= parent_score` without a positive tolerance. A previous `1e-7` relaxation admitted a two-entity counterexample. Source and numerical records from that version remain in the historical evidence archive. The corrected guard is conservative about self-edges: their rounding overshoots can cause fallback even when ignoring the self-edge would be safe.
 
 ```bash
-python work/audit_strict_guard.py evidence/repeat_20261029/native_traces --output results/strict_guard_verification.json
+python work/audit_strict_guard.py local/operator/repeat_20261029/native_traces --output results/strict_guard_verification.json
 ```
 
 Run `prepare.py` first to fetch the pinned native traversal used by this check. The audit extracts the actual guard and flat-selection function from the public runner, checks three tolerance counterexamples, replays 358 saved native traces including every fallback query, and checks 4,000 synthetic prefixes. The operator-results evidence also contains fresh native/compiled latency measurements with the strict guard; the table exporter selects those measurements when present. These follow-up measurements preserve the original query subset and repetition protocol and do not overwrite the historical measurements.
@@ -337,9 +346,9 @@ The cohort experiment preserves the complete gallery and changes only query grou
 
 ## Interpretation and reproducibility
 
-Results are generated under `results/`; images and arrays are not Git-tracked. Keep negative, failed, and unresolved outcomes. Optimal-set inclusion is not a ranking metric, repeated partitions reuse the same queries, and cross-dataset differences do not identify a causal mechanism. Confidence intervals quantify the specified query/image-cluster variation, not variation across machines or foundation-model pretraining datasets.
+Fresh runs write under `results/` in the working copy. Images and arrays are not Git-tracked. Keep negative, failed, and unresolved outcomes. Optimal-set inclusion is not a ranking metric, repeated partitions reuse the same queries, and cross-dataset differences do not identify a causal mechanism. Confidence intervals quantify the specified query/image-cluster variation, not variation across machines or foundation-model pretraining datasets.
 
-This source release separates executable code from numerical evidence and public inputs. Stored-array verification, fresh index/search execution, and full encoder inference are distinct operations. Source URLs and hashes identify public inputs; acquisition scripts verify complete downloads. The evidence archives retain failed runs, corrected references and fixed protocols. Existing experiment directory names are stable identifiers used by the verification commands. No external independent replication is claimed.
+Stored-array verification, fresh index/search execution, and full encoder inference are distinct operations. Source URLs and hashes identify public inputs; acquisition scripts verify complete downloads. The evidence archives retain failed runs, corrected references and fixed protocols. Existing experiment directory names are stable identifiers used by the verification commands. No external independent replication is claimed.
 
 ## Upstream implementations
 

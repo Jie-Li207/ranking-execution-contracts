@@ -1,0 +1,16 @@
+launch 2026-11-29T23:17:52+0800 git=97b02d6b3407139711fb1dc887ee19ea89f4302d
+runtime/python312/python/python.exe ./r3/prepare_10m.py --distro Ubuntu-22.04
+wsl -d Ubuntu-22.04 -- g++ -std=c++17 -O3 -march=native -pthread -Iprior/work/hnswlib-0.8.0 ./r3/build_prefix.cpp -o ./work/r3_build/e13_native_builder.new
+index filesystem available=19159187456 minimum_additional_bytes=13216000192
+wsl -d Ubuntu-22.04 -- ./work/r3_build/e13_native_builder work/large/input/t2i_10016384.fbin work/large/index/t2i_10000000_20261030.index 10000000 4000000 4000000
+wsl -d Ubuntu-22.04 -- ./work/r3_build/e13_native_builder work/large/input/t2i_10016384.fbin work/large/index/t2i_10000000_20261030.index 10000000 4000000 0
+verified existing-or-new native snapshot sha256=1ab3a9530c14d89c1f084675c1f6f4d7cd01749c238afb59f4cd1e055572c139
+runtime/python312/python/python.exe -B ./r3/exact_top10.py --phase confirm --base work/large/input/t2i_10016384.fbin --queries prior/work/data/queries.fbin --prior-service ./work/r3_pack/prev_code/service/service.py --scale 10000000 --device cuda --out ./work/r3_exact/e13_staging
+launch 2026-11-30T01:05:46+0800 git=79bcee3ad1448250db4b50f95ee92481eb158aaf
+runtime/python312/venv/Scripts/python.exe ./r3/prepare_10m.py --distro Ubuntu-22.04
+verified existing-or-new native snapshot sha256=1ab3a9530c14d89c1f084675c1f6f4d7cd01749c238afb59f4cd1e055572c139
+runtime/python312/venv/Scripts/python.exe -B ./r3/exact_top10.py --phase confirm --base work/large/input/t2i_10016384.fbin --queries prior/work/data/queries.fbin --prior-service ./work/r3_pack/prev_code/service/service.py --scale 10000000 --device cuda --out ./work/r3_exact/e13_staging
+launch 2026-11-30T01:09:57+0800 git=7b367a3303851fae6468d0b6ca1677f14c5e1915
+runtime/python312/venv/Scripts/python.exe ./r3/prepare_10m.py --distro Ubuntu-22.04
+verified existing-or-new native snapshot sha256=1ab3a9530c14d89c1f084675c1f6f4d7cd01749c238afb59f4cd1e055572c139
+verified existing-or-new exact reference sha256=f45e5e2e0c876b777a7db264f08e818a9249aab0b23362cc5549991362dfd6f2

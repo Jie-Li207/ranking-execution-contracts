@@ -1,0 +1,9 @@
+scale,engine,seed,variant,mutation,amount,reason
+10000000,hnswlib,20261030,Flat,soft_delete_permille,1,R2 Flat and Tiered contracts apply only to append with the unfiltered native path
+10000000,hnswlib,20261030,Tiered,soft_delete_permille,1,R2 Flat and Tiered contracts apply only to append with the unfiltered native path
+10000000,hnswlib,20261030,Flat,soft_delete_permille,10,R2 Flat and Tiered contracts apply only to append with the unfiltered native path
+10000000,hnswlib,20261030,Tiered,soft_delete_permille,10,R2 Flat and Tiered contracts apply only to append with the unfiltered native path
+10000000,hnswlib,20261030,Flat,filter_append1024_pct,50,R2 Flat and Tiered contracts apply only to append with the unfiltered native path
+10000000,hnswlib,20261030,Tiered,filter_append1024_pct,50,R2 Flat and Tiered contracts apply only to append with the unfiltered native path
+10000000,hnswlib,20261030,Flat,filter_append1024_pct,20,R2 Flat and Tiered contracts apply only to append with the unfiltered native path
+10000000,hnswlib,20261030,Tiered,filter_append1024_pct,20,R2 Flat and Tiered contracts apply only to append with the unfiltered native path

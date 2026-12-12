@@ -1,0 +1,15 @@
+{
+  "commit": "cd22a6c2023a604bd1179e3791ec3201ca45d31a",
+  "recording_provenance_sha256": "3627a5dad3efef0fc0a840146c004bceed79179400db71a0befe38310dc2c05b",
+  "audit_sources": {
+    "e20/audit/check_previous.py": "e12e7911e67726d22a3b963507faf50003ce59dd9a11d4e8fe5a2192d0765922",
+    "e20/audit/witnesses.py": "0a4e391cc5abfdb683abfa0faddf7255b549162cd81490f2f5ea551d7f25021b",
+    "service/release_replay.py": "f30d352433d87572b46bcb1a03f0f9decd231c6f317e5cba9c3a19dbd154033b"
+  },
+  "audit_output_sha256": {
+    "r3_native_comparison.csv": "f6c37e5ddc1d46c4cc53dfd98b3cf9ec77396e1ecfefae507b6583166b56133a",
+    "native_witness_audit.csv": "bed92e6ec5fed4f4db62a35db32634a2397dfa1ec0e92500371d33dc4990bc8e",
+    "review_release.json": "82eb8228232b5da5407aa15eb39f8e976e9e3c42ff6ba2cd1b340d05098742ba"
+  },
+  "r3_native_oracle_evidence": "outputs/RankingContracts_R3/results/E15/raw/100000"
+}

@@ -1,0 +1,25 @@
+# G0.2 header audit and hook review
+
+The supplied checker passed for all seven header trees in `checker_runs.json`. Each tree's seven headers matched a fresh generation byte for byte. The unchanged six headers in each tree matched their upstream hnswlib 0.8.0 SHA-256 values. The generated R3 service, E11 and E15 trees additionally matched their original recorded build checksums. `header_sha256.csv` contains all 49 comparisons. The tests below use line numbers in the instrumented headers, as in the individual diff reports.
+
+| Header tree | Original lines removed | New nonblank hook lines | Unmatched deletions |
+|---|---:|---:|---:|
+| R2 Flat8 observer | 0 | 10 | 0 |
+| R2 coverage adapter | 5 | 16 | 0 |
+| R3 service, R3 compact coverage, R3 E13 coverage (each) | 5 | 17 | 0 |
+| R3 E15 conformance | 6 | 37 | 0 |
+| R4 dense and sparse Flat (shared hooks) | 0 | 9 | 0 |
+
+## Which state the hooks access
+
+* **R2 Flat8** — L23–27 hold the version array and per-thread read recorder. L493 and L504 append the existing vertex ID on each observed level-zero or upper-level list access. L594–595 copy the old list into scratch. L636 compares its length and ordered contents after the native write and increments only the observer-owned version for the changed node. The return values, underlying lists and graph update decisions are untouched.
+* **R3 service, compact coverage and E13 coverage** — These three generated headers have identical bytes. L24 installs the audit pointer. L325, L364, L391, L404 and L1292 record the phase-two entry, scanned node and threshold, evaluated ID, actual queue push and upper-level read, respectively. L591–592 copy a pre-prune neighbor list to private scratch. L632–636 delimit and perform post-write observation, compute the native rewrite/ordered-change predicates and notify the recorder. Depending on the wrapper, that notification updates observer-owned versions, append records, reset state or upper-level validation state. L1282, L1314–1315 and L1322 extract the existing phase-one search loop into `replayEntry`, return its current vertex and call it from `searchKnn`. This is a control-flow refactoring. The original loop body, visited-node order, comparisons and entry are preserved.
+* **R2 coverage adapter** — L24, L325, L364, L391, L590–591, L631–635, L1281, L1291, L1313–1314 and L1321 have the roles of the R3 service hooks above. This earlier adapter does not record the additional candidate push. Its read and write callbacks append to certificates or maintain audit counters/logs.
+* **R3 E15** — L24–25 attach the audit and conformance recorders. L326–327 record entry. L333, L403, L1299 and L1320 record an already-computed native distance. L336, L341, L345, L367, L414, L424 and L438 record a native result/candidate push or the heap top immediately before a pop. L371, L373, L390, L400, L1307 and L1309 record scans, reads, neighbors or evaluation. L603–605 save the pre-change list and versions in observer state. L633 increments the conformance rewrite counter. L646–650 inspect the native update and notify the audit recorder. L1296, L1331–1332 and L1339 perform the phase-one extraction above. L1351, L1357 and L1358 observe the native output operations. In particular, `Conformance::record` copies the existing float's bits into a private event buffer. Neither it nor the bookkeeping callbacks write to a native heap, change an adjacency list or supply an input to a search decision.
+* **R4 Flat** — L24–25 attach the private version registry and thread-local read sink. L489 and L500 record IDs for the same adjacency accessors as Flat8. L590–591 copy the ordered pre-update list to scratch. L632–634 compare the resulting list to that scratch, then increment the version of the existing neighbor only when its ordered list has changed. Dense or sparse state, generation and cache validity belong to the wrapper. All nine lines observe native search or graph state. The side effects are writes to observer state.
+
+## Source and byte provenance
+
+The generating code was compared with R3 commit `7b0c1f6348c6277c304cab671d3280970b734e39`. Under the original Linux Python environment, the historical build products were regenerated from the verified seven upstream files using the private scratch trees. The R2 Flat8 offline regeneration also used the already-sealed upstream license. The checker SHA-256 is `f1abb49e97a8780994bfd4224f07ca5120e386b69b6a2abb38e0e336c1f34ec1`. The original service header digest is `0fb2c1b1d3aae1ea959b536f96844f3f3ae6a2f32ce063f2c31f93d84a7e5c32`. The package author's Windows audit reports `a031e4f0f78ff14b9c2294208a51f063aecef28f29fb153f7d14e0189c1266fd` for the instrumented service header. Converting only the sealed Linux header's LF separators to CRLF exactly reproduces that Windows digest. `legacy_provenance.json` records both values, generator identities and the three historical receipts.
+
+The complete line lists are in the individual reports. Counts exclude blank lines for the moved/new/unmatched categories, as specified by the checker. The development test and the 2,048-query confirmation gate separately assess the runtime effects.
